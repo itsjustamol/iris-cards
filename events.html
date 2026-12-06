@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Events</title>
+<meta name="theme-color" content="#faf9f7">
+<style>
+  :root{
+    --bg:#faf9f7;
+    --ink:#131210;
+    --mute:#9a968e;
+    --faint:#ebe8e2;
+    --accent:#2563eb;
+    --urgent:#dc2626;
+    --watch:#ca8a04;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:var(--bg)}
+  body{
+    color:var(--ink);
+    font:400 16px/1.45 ui-sans-serif,-apple-system,"SF Pro Text",Inter,Segoe UI,system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    padding:38px 22px;
+  }
+  .wrap{width:100%;max-width:520px;margin:0 auto}
+
+  .top{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 28px}
+  .top h1{font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0}
+  .top span{font-size:13.5px;color:var(--mute)}
+
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
+  .pill{
+    padding:6px 14px;border-radius:100px;font-size:12px;font-weight:500;
+    cursor:pointer;border:1px solid var(--faint);background:transparent;
+    color:var(--mute);transition:all 0.15s ease;
+  }
+  .pill:hover{border-color:#ccc;color:var(--ink)}
+  .pill.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+  .event{
+    padding:18px 0;border-top:1px solid var(--faint);
+  }
+  .event:last-child{border-bottom:1px solid var(--faint)}
+
+  .event-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:0 0 6px}
+  .event-name{font-size:16.5px;font-weight:560;letter-spacing:-.012em;margin:0}
+  .event-priority{
+    font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+    padding:3px 8px;border-radius:4px;white-space:nowrap;
+  }
+  .priority-urgent{background:#fef2f2;color:var(--urgent)}
+  .priority-watch{background:#fefce8;color:var(--watch)}
+
+  .event-meta{font-size:13.5px;color:var(--mute);margin:0 0 8px}
+  .event-desc{font-size:14px;color:var(--ink);line-height:1.5;margin:0 0 10px}
+  .event-price{font-size:13px;font-weight:500;color:var(--ink)}
+
+  .event-actions{display:flex;gap:10px;margin:12px 0 0}
+  .event-actions a{
+    font-size:12px;font-weight:500;color:var(--accent);text-decoration:none;
+  }
+  .event-actions a:hover{text-decoration:underline}
+
+  .empty{text-align:center;padding:60px 20px;color:var(--mute);font-size:14px}
+
+  .section-label{
+    font-size:11px;font-weight:620;letter-spacing:.15em;text-transform:uppercase;
+    color:var(--mute);margin:32px 0 12px;padding-top:8px;
+  }
+  .section-label:first-of-type{margin-top:0}
+
+  @media (max-width:420px){
+    .event-name{font-size:15px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <h1>Events</h1>
+    <span id="city">Vancouver</span>
+  </div>
+
+  <div class="filters">
+    <button class="pill active" data-filter="all">All</button>
+    <button class="pill" data-filter="this-week">This Week</button>
+    <button class="pill" data-filter="urgent">Urgent</button>
+    <button class="pill" data-filter="watch">Watch</button>
+  </div>
+
+  <div id="events-container">
+    <p class="empty">Loading events...</p>
+  </div>
+</div>
+
+<script>
+const EVENTS_URL = 'https://raw.githubusercontent.com/itsjustamol/iris-cards/main/events.json';
+
+let allEvents = [];
+let currentFilter = 'all';
+
+async function loadEvents() {
+  try {
+    const res = await fetch(EVENTS_URL + '?t=' + Date.now());
+    const data = await res.json();
+    allEvents = data.events || [];
+    renderEvents();
+  } catch (e) {
+    document.getElementById('events-container').innerHTML =
+      '<p class="empty">Could not load events</p>';
+  }
+}
+
+function renderEvents() {
+  const container = document.getElementById('events-container');
+  const now = new Date();
+  const city = 'vancouver'; // hardcoded for now
+
+  // Filter to vancouver events in the future
+  let events = allEvents.filter(e => {
+    const eventDate = new Date(e.date);
+    const isVancouver = (e.city || '').toLowerCase().includes('vancouver');
+    const isFuture = eventDate >= new Date(now.toDateString());
+    return isVancouver && isFuture;
+  });
+
+  // Sort by date
+  events.sort((a, b) => new Date(a.date) - new Date(b.date));
+
+  // Apply filter
+  if (currentFilter === 'this-week') {
+    const weekEnd = new Date(now);
+    weekEnd.setDate(weekEnd.getDate() + 7);
+    events = events.filter(e => new Date(e.date) <= weekEnd);
+  } else if (currentFilter === 'urgent') {
+    events = events.filter(e => e.priority === 'urgent');
+  } else if (currentFilter === 'watch') {
+    events = events.filter(e => e.priority === 'watch');
+  }
+
+  if (events.length === 0) {
+    container.innerHTML = '<p class="empty">No upcoming events</p>';
+    return;
+  }
+
+  // Group by date
+  const grouped = {};
+  events.forEach(e => {
+    const d = e.date;
+    if (!grouped[d]) grouped[d] = [];
+    grouped[d].push(e);
+  });
+
+  let html = '';
+  for (const date of Object.keys(grouped).sort()) {
+    const dateObj = new Date(date + 'T12:00:00');
+    const dayName = dateObj.toLocaleDateString('en-US', { weekday: 'short' });
+    const monthDay = dateObj.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+
+    html += `<p class="section-label">${dayName} ${monthDay}</p>`;
+
+    for (const event of grouped[date]) {
+      const priorityClass = event.priority === 'urgent' ? 'priority-urgent' :
+                           event.priority === 'watch' ? 'priority-watch' : '';
+      const priorityLabel = event.priority === 'urgent' ? 'Urgent' :
+                           event.priority === 'watch' ? 'Watch' : '';
+
+      html += `
+        <div class="event">
+          <div class="event-header">
+            <p class="event-name">${escapeHtml(event.name)}</p>
+            ${priorityLabel ? `<span class="event-priority ${priorityClass}">${priorityLabel}</span>` : ''}
+          </div>
+          <p class="event-meta">${escapeHtml(event.time || 'TBA')} · ${escapeHtml(event.venue || 'TBA')}</p>
+          ${event.description ? `<p class="event-desc">${escapeHtml(event.description.substring(0, 200))}${event.description.length > 200 ? '...' : ''}</p>` : ''}
+          ${event.price ? `<p class="event-price">${escapeHtml(event.price)}</p>` : ''}
+          <div class="event-actions">
+            ${event.ticket_url ? `<a href="${escapeHtml(event.ticket_url)}" target="_blank">Tickets</a>` : ''}
+            ${event.post_url ? `<a href="${escapeHtml(event.post_url)}" target="_blank">Source</a>` : ''}
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  container.innerHTML = html;
+}
+
+function escapeHtml(str) {
+  if (!str) return '';
+  return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+// Filter buttons
+document.querySelectorAll('.pill').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentFilter = btn.dataset.filter;
+    renderEvents();
+  });
+});
+
+loadEvents();
+</script>
+</body>
+</html>
