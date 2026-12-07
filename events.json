@@ -4875,9 +4875,9 @@
       "time": "22:00-04:00",
       "venue": "Platform9, 390 Industrial Ave",
       "city": "Vancouver",
-      "description": "Techno all-night open-to-close journey, Funktion-One, promoter ridetherave (a TU002 crew). Stackable after Los Duendes @ Tyrant (9:30pm show, 1019 Seymour).",
+      "description": "Ride The Rave presents Behrad Tehrani open-to-close at Platform9, Funktion-One. Techno/euphoric. DATE CONTRADICTION STILL UNRESOLVED as of Dec 7 00:40: RA date field + JSON-LD = Fri Dec 18 22:00-04:00; flyer prose = Saturday Dec 19 10PM-LATE. Verify day-of before going. Phase 1 $15 STILL onsale Dec 7 (despite promoter 'only 5 left' story Dec 6 — marketing pressure); Phase 2 $20 / Final $25 upcoming. 39 interested.",
       "priority": "watch",
-      "price": "from $15 + door",
+      "price": "Phase 1 $15 (5 left Dec 6) / Phase 2 $20 / Final $25",
       "tags": [
         "platform9",
         "techno",
@@ -5460,25 +5460,6 @@
       "found_at": "2026-12-03T00:45:01.125265+00:00"
     },
     {
-      "id": "behrad-tehrani-platform9-2026-12-19",
-      "name": "Behrad Tehrani: ALL NIGHT LONG",
-      "date": "2026-12-19",
-      "time": "22:00-04:00",
-      "venue": "Platform9, 390 Industrial Ave",
-      "city": "Vancouver",
-      "description": "All-night single-artist techno journey, Funktion-One. ridetherave promoter. Dec 19 calendar clear.",
-      "priority": "standard",
-      "price": "$15+",
-      "tags": [
-        "techno",
-        "platform9",
-        "all-night"
-      ],
-      "ticket_url": "https://ra.co/events/2589581",
-      "source_account": "ride.therave",
-      "found_at": "2026-12-03T00:45:01.125269+00:00"
-    },
-    {
       "id": "rlx-020-saturna-gastown-2026-12-06",
       "name": "RLX 020 - Rhythm Lounge: Building Community w/ Saturna",
       "date": "2026-12-06",
@@ -5599,7 +5580,7 @@
       "time": "23:00-04:00",
       "venue": "Village Studios, 1024 Davie St",
       "city": "Vancouver",
-      "description": "Deep groovy house to close the holidays. Lineup TBA. Free entry before midnight with RSVP ($1 fee); $15+fees after midnight subject to capacity. 19+. Same night as VANTEK 7yr anniversary.",
+      "description": "Deep groovy house to close the holidays. Lineup TBA. Free entry before midnight with RSVP ($1 fee); $15+fees after midnight subject to capacity. 19+. Card (story Dec 7): 1022 Davie St BSMT, free RSVP also via villagestudios.life. Story tagged lexvs, tiagoderenor, ariaamusic_, celeeexa, garfield_discoteque — possible lineup, UNCONFIRMED. Same night as VANTEK 7yr.",
       "priority": "watch",
       "price": "free before midnight w/ RSVP ($1 fee) / $22.31 all-in",
       "tags": [
@@ -5874,9 +5855,9 @@
       "time": "17:00-22:00",
       "venue": "TBA (secret location, Vancouver)",
       "city": "Vancouver",
-      "description": "RainforestMusic (El Salvador-founded collective/label) social listening-dance gathering: warm basslines, lush melodies, shuffling house/techno, explicitly pitched as music-discovery + conversation. 18+. Early bird $17.05 onsale, GA $22.75 upcoming, sales close day-of 17:00. Surfaced via casa_encasa_it story reshare (bloks platform9.yvr + rainforestmusic). Overlaps Goldeneyes 7pm; ends 22:00 as sub zero Vera Logdanidi gets going.",
+      "description": "RainforestMusic (El Salvador-founded collective/label) social listening-dance gathering: warm basslines, lush melodies, shuffling house/techno, explicitly pitched as music-discovery + conversation. 18+. TIER FLIP Dec 6 eve: Early bird $17.05 CLOSED, GA $22.75 ONSALE, sales close day-of 17:00. Surfaced via casa_encasa_it story reshare (bloks platform9.yvr + rainforestmusic). Overlaps Goldeneyes 7pm; ends 22:00 as sub zero Vera Logdanidi gets going. Venue + lineup STILL TBA as of Dec 6 eve (page last updated 27d ago); reveal likely close to day-of.",
       "priority": "watch",
-      "price": "$17.05 early bird / $22.75 GA (CAD, RA)",
+      "price": "$22.75 GA (early bird closed)",
       "tags": [
         "house",
         "melodic",
@@ -5915,7 +5896,7 @@
       "time": "7:00 PM",
       "venue": "Rogers Arena (Party Zone, next to the field)",
       "city": "Vancouver",
-      "description": "Sebastian letsadventurevan community meetup: Vancouver Warriors lacrosse home opener from the Party Zone, right beside the field, walk-around social format. $35, no refunds. DRAINING: 6 spots Dec 6 midday -> 4 by Dec 6 evening (store qty). Same register as the Goldeneyes hockey meetup. Calendar clear Dec 18 eve (only 9am meeting).",
+      "description": "Sebastian letsadventurevan community meetup: Vancouver Warriors lacrosse home opener from the Party Zone, right beside the field, walk-around social format. $35, no refunds. DRAINING: 6 spots Dec 6 midday -> 4 Dec 6 eve -> 3 by Dec 6 late eve (store qty). Same register as the Goldeneyes hockey meetup. Calendar clear Dec 18 eve (only 9am meeting).",
       "priority": "watch",
       "price": "$35 CAD",
       "tags": [
@@ -5927,7 +5908,28 @@
       "ticket_url": "https://www.letsadventurevan.ca/store/p/lacrosse-party-zone-december-18th",
       "source_account": "letsadventurevan",
       "found_at": "2026-12-06T16:43:53.862693+00:00"
+    },
+    {
+      "id": "dj-planet-express-platform9-2026-12-11",
+      "name": "Motions x Translucent Nights: DJ Planet Express",
+      "date": "2026-12-11",
+      "time": "22:00-04:00",
+      "venue": "Platform9, 390 Industrial Ave",
+      "city": "Vancouver",
+      "description": "Toronto producer DJ Planet Express headlines Platform9 — house/jungle/footwork, high energy. Support: Nead Cullen, Taskamm, inpulse.mp3. Promoters Motions x Translucent (small DJ collectives). Fri eve calendar clear; night before the Dec 12 cluster.",
+      "priority": "standard",
+      "price": "$17.31-$35.41 CAD incl fees, InStock",
+      "tags": [
+        "house",
+        "jungle",
+        "footwork",
+        "platform9"
+      ],
+      "post_url": "https://www.instagram.com/p/DgobNqvxtF7/",
+      "ticket_url": "https://www.eventbrite.com/e/2005109469399",
+      "source_account": "translucent.__ (feed)",
+      "found_at": "2026-12-07T08:43:35.624025+00:00"
     }
   ],
-  "last_updated": "2026-12-07T00:43:16.831908+00:00"
+  "last_updated": "2026-12-07T08:43:35.624290+00:00"
 }
