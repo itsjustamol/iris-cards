@@ -5108,7 +5108,7 @@
       "time": "14:00-18:00",
       "venue": "North Point Brewing, North Vancouver",
       "city": "Vancouver",
-      "description": "Sebastian's community Christmas party, daytime 2-6pm — stacks before the Dec 19 evening cluster (Behrad/Brain Bath/Los Duendes).",
+      "description": "Sebastian's community Christmas party, daytime 2-6pm, $40 incl 2 drinks (beer/wine). WAS SOLD OUT - 1 SPOT RE-OPENED Dec 6 evening (store qty 0 -> 1). Note Bon Iver Lobe hold Dec 19 17:00 overlaps the last hour; 2-5pm then Lobe works. Stacks before the Dec 19 evening cluster (Behrad/Brain Bath/Los Duendes).",
       "priority": "standard",
       "price": "ticket link in their store",
       "tags": [
@@ -5181,7 +5181,7 @@
       "time": "7:00pm-9:00pm",
       "venue": "Lobe Studio, 713 E Hastings",
       "city": "Vancouver",
-      "description": "Live spatial-sound performances by Carmen, Ephemeral Objects, Dysaart on the 4DSOUND system. CLASHES Khotin live at Biltmore (19:00-24:00) same night.",
+      "description": "Live spatial-sound performances by Carmen, Ephemeral Objects, Dysaart on the 4DSOUND system. CLASHES Khotin live at Biltmore (19:00-24:00) same night. SOLD OUT (lobe story Dec 6 eve: 'Part 2 tonight, all live ambient, sold out'). Lineup: Carmen, Ephemeral Objects, Dysaart, 7-9pm.",
       "priority": "standard",
       "price": "tickets via lobestudio bio link",
       "tags": [
@@ -5907,7 +5907,27 @@
       "ticket_url": "https://www.eventbrite.com/e/wild-wreath-making-workshop-tickets-2005583868339",
       "source_account": "thegardenstrathcona",
       "found_at": "2026-12-06T08:44:57.072526+00:00"
+    },
+    {
+      "id": "lacrosse-party-zone-rogers-arena-2026-12-18",
+      "name": "Lacrosse Party Zone: Warriors Home Opener (letsadventurevan)",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "venue": "Rogers Arena (Party Zone, next to the field)",
+      "city": "Vancouver",
+      "description": "Sebastian letsadventurevan community meetup: Vancouver Warriors lacrosse home opener from the Party Zone, right beside the field, walk-around social format. $35, no refunds. DRAINING: 6 spots Dec 6 midday -> 4 by Dec 6 evening (store qty). Same register as the Goldeneyes hockey meetup. Calendar clear Dec 18 eve (only 9am meeting).",
+      "priority": "watch",
+      "price": "$35 CAD",
+      "tags": [
+        "community",
+        "sports",
+        "social",
+        "letsadventurevan"
+      ],
+      "ticket_url": "https://www.letsadventurevan.ca/store/p/lacrosse-party-zone-december-18th",
+      "source_account": "letsadventurevan",
+      "found_at": "2026-12-06T16:43:53.862693+00:00"
     }
   ],
-  "last_updated": "2026-12-06T08:44:57.072904+00:00"
+  "last_updated": "2026-12-07T00:43:16.831908+00:00"
 }

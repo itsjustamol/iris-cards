@@ -112,6 +112,37 @@ async function loadEvents() {
   }
 }
 
+const STOP = new Set(['the','a','an','and','with','w','x','at','in','on','of','to','for','live','vs','by']);
+function nameToks(s){
+  return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').split(' ')
+    .filter(t => t && !STOP.has(t));
+}
+// Same real-world event scraped twice under different titles.
+// Hard key first (identical ticket url), then name-token similarity. No price-based
+// matching: two different shows on one night often share a price, and merging those
+// would HIDE an event, which is worse than listing one twice.
+function isSameEvent(a, b){
+  const ua = (a.ticket_url||'').trim(), ub = (b.ticket_url||'').trim();
+  if (ua && ua === ub) return true;
+  const fa = nameToks(a.name), fb = nameToks(b.name);
+  const ta = new Set(fa), tb = new Set(fb);
+  if (!ta.size || !tb.size) return false;
+  let inter = 0;
+  ta.forEach(t => { if (tb.has(t)) inter++; });
+  const union = new Set([...ta, ...tb]).size;
+  if (inter / union >= 0.5) return true;
+  if (inter >= 2 && inter / Math.min(ta.size, tb.size) >= 0.75) return true;
+  return false;
+}
+function dedupe(events){
+  const out = [];
+  for (const e of events){
+    const hit = out.find(x => x.date === e.date && isSameEvent(e, x));
+    if (!hit) out.push(e);
+  }
+  return out;
+}
+
 function renderEvents() {
   const container = document.getElementById('events-container');
   const now = new Date();
@@ -127,6 +158,15 @@ function renderEvents() {
 
   // Sort by date
   events.sort((a, b) => new Date(a.date) - new Date(b.date));
+
+  // Collapse the same event scraped twice under different titles
+  events = dedupe(events);
+
+  // Header count: what's actually in the next 14 days
+  const horizon = new Date(now.toDateString());
+  horizon.setDate(horizon.getDate() + 14);
+  const n14 = events.filter(e => new Date(e.date + 'T12:00:00') <= horizon).length;
+  document.getElementById('city').textContent = 'Vancouver \u00b7 ' + n14 + ' in 14 days';
 
   // Apply filter
   if (currentFilter === 'this-week') {
