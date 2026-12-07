@@ -5929,7 +5929,45 @@
       "ticket_url": "https://www.eventbrite.com/e/2005109469399",
       "source_account": "translucent.__ (feed)",
       "found_at": "2026-12-07T08:43:35.624025+00:00"
+    },
+    {
+      "id": "gorgomish-mathew-jonson-boxing-day-2026-12-26",
+      "name": "Mathew Jonson (live) + DJ D.DEE Boxing Day afterhours at Gorg-O-Mish",
+      "date": "2026-12-26",
+      "time": "11:00 PM - 8:00 AM",
+      "venue": "Gorg-O-Mish, 695 Smithe St",
+      "city": "Vancouver",
+      "description": "BIG ONE ON BOXING DAY: Mathew Jonson LIVE (Wagon Repair/Cobblestone Jazz, hometown legend) + DJ D.DEE (Pacific Rhythm orbit) + Overland + Leon V. Special extended 11pm-8am session (normal afterhours is 2-8am). Tickets on AdmitONE but the link is NOT live yet - gorgomish.com only lists through Dec 20. Watch for the drop. THIRD Dec 26 option: collides with lullaby DDI (11pm-4am, free RSVP before midnight) and VANTEK 7yr. Strongest taste fit of the three. Calendar clear.",
+      "priority": "watch",
+      "price": "TBA (AdmitONE link pending)",
+      "tags": [
+        "afterhours",
+        "melodic-techno",
+        "live-electronic",
+        "vancouver-underground"
+      ],
+      "source_account": "pacificspirit (reshare of gorgomish)",
+      "found_at": "2026-12-07T16:45:48.464575+00:00"
+    },
+    {
+      "id": "city-of-the-sun-los-duendes-fox-cabaret-2027-01-21",
+      "name": "City of the Sun + Los Duendes at Fox Cabaret",
+      "date": "2027-01-21",
+      "time": "8:00 PM",
+      "venue": "Fox Cabaret, 2321 Main St",
+      "city": "Vancouver",
+      "description": "NYC instrumental trio (two guitars + drums, flamenco/post-rock, busking origins) with local latin-psych band Los Duendes supporting. Small room (~300 cap). $25 + $8.80 fees = $33.80, InStock. Timbre Concerts. Thu night, calendar clear (Jan swept, 19-row denominator).",
+      "priority": "standard",
+      "price": "$33.80 CAD incl fees",
+      "ticket_url": "https://www.ticketweb.ca/event/city-of-the-sun-los-the-fox-cabaret-tickets/14249854",
+      "tags": [
+        "live-music",
+        "small-venue",
+        "instrumental"
+      ],
+      "source_account": "foxcabaret story (losduendesmusic blok)",
+      "found_at": "2026-12-07T16:45:48.464905+00:00"
     }
   ],
-  "last_updated": "2026-12-07T08:43:35.624290+00:00"
+  "last_updated": "2026-12-07T16:45:48.464909+00:00"
 }
