@@ -143,36 +143,39 @@ function dedupe(events){
   return out;
 }
 
+// Every date in the feed is a bare 'YYYY-MM-DD'. new Date('2026-12-06') parses as UTC
+// midnight, which in Vancouver is 4pm the PREVIOUS day - that silently dropped every
+// event happening TODAY. Always anchor a feed date at local noon instead.
+function eventDate(e){ return new Date((e.date || '') + 'T12:00:00'); }
+function startOfToday(){ const d = new Date(); d.setHours(0,0,0,0); return d; }
+
 function renderEvents() {
   const container = document.getElementById('events-container');
-  const now = new Date();
-  const city = 'vancouver'; // hardcoded for now
+  const today = startOfToday();
 
-  // Filter to vancouver events in the future
+  // Filter to vancouver events today or later
   let events = allEvents.filter(e => {
-    const eventDate = new Date(e.date);
     const isVancouver = (e.city || '').toLowerCase().includes('vancouver');
-    const isFuture = eventDate >= new Date(now.toDateString());
-    return isVancouver && isFuture;
+    return isVancouver && eventDate(e) >= today;
   });
 
   // Sort by date
-  events.sort((a, b) => new Date(a.date) - new Date(b.date));
+  events.sort((a, b) => eventDate(a) - eventDate(b));
 
   // Collapse the same event scraped twice under different titles
   events = dedupe(events);
 
-  // Header count: what's actually in the next 14 days
-  const horizon = new Date(now.toDateString());
-  horizon.setDate(horizon.getDate() + 14);
-  const n14 = events.filter(e => new Date(e.date + 'T12:00:00') <= horizon).length;
+  // Header count: what's actually in the next 14 days, today included, day 14 included
+  const horizon = startOfToday();
+  horizon.setDate(horizon.getDate() + 15); // exclusive bound, so day 14 counts
+  const n14 = events.filter(e => eventDate(e) < horizon).length;
   document.getElementById('city').textContent = 'Vancouver \u00b7 ' + n14 + ' in 14 days';
 
   // Apply filter
   if (currentFilter === 'this-week') {
-    const weekEnd = new Date(now);
-    weekEnd.setDate(weekEnd.getDate() + 7);
-    events = events.filter(e => new Date(e.date) <= weekEnd);
+    const weekEnd = startOfToday();
+    weekEnd.setDate(weekEnd.getDate() + 8); // exclusive, so a full 7 days ahead counts
+    events = events.filter(e => eventDate(e) < weekEnd);
   } else if (currentFilter === 'urgent') {
     events = events.filter(e => e.priority === 'urgent');
   } else if (currentFilter === 'watch') {
