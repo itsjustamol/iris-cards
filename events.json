@@ -3677,7 +3677,7 @@
       "time": "5:00 PM + 7:00 PM sessions",
       "venue": "Lobe Spatial Sound Studio, 713 E Hastings St (Strathcona)",
       "city": "Vancouver",
-      "description": "Full-album pitch-black listening of 22, A Million in the 4DSOUND room. Announced on pitchblackplayback.com Vancouver page; TICKETS NOT ON SALE YET (no Shopify product live Nov 12) - watch for the drop, these sell out. Other cities priced GBP 10-15.",
+      "description": "Full-album pitch-black listening of 22, A Million in the 4DSOUND room. Announced on pitchblackplayback.com Vancouver page; TICKETS NOT ON SALE YET (no Shopify product live Nov 12) - watch for the drop, these sell out. Other cities priced GBP 10-15. Dec 7 lobestudio story: \"ADDED A FEW MORE DATES SINCE TIX WENT SO FAST\" over the Dec 13 card - extra sessions exist if Dec 13 is gone. NOTE amol already holds the Dec 19 17:00 session (on his calendar) - never scarcity-alert this.",
       "priority": "watch",
       "price": "TBA (~GBP 12 equiv in other cities)",
       "tags": [
@@ -4875,7 +4875,7 @@
       "time": "22:00-04:00",
       "venue": "Platform9, 390 Industrial Ave",
       "city": "Vancouver",
-      "description": "Ride The Rave presents Behrad Tehrani open-to-close at Platform9, Funktion-One. Techno/euphoric. DATE CONTRADICTION STILL UNRESOLVED as of Dec 7 00:40: RA date field + JSON-LD = Fri Dec 18 22:00-04:00; flyer prose = Saturday Dec 19 10PM-LATE. Verify day-of before going. Phase 1 $15 STILL onsale Dec 7 (despite promoter 'only 5 left' story Dec 6 — marketing pressure); Phase 2 $20 / Final $25 upcoming. 39 interested.",
+      "description": "Ride The Rave presents Behrad Tehrani open-to-close at Platform9, Funktion-One. Techno/euphoric. DATE CONTRADICTION STILL UNRESOLVED as of Dec 7 00:40: RA date field + JSON-LD = Fri Dec 18 22:00-04:00; flyer prose = Saturday Dec 19 10PM-LATE. Verify day-of before going. Phase 1 $15 STILL onsale Dec 7 (despite promoter 'only 5 left' story Dec 6 — marketing pressure); Phase 2 $20 / Final $25 upcoming. 39 interested. Dec 7 pm read: unchanged (field Fri Dec 18 22:00 vs prose Dec 19; Phase 1 $15 onsale, 40 interested).",
       "priority": "watch",
       "price": "Phase 1 $15 (5 left Dec 6) / Phase 2 $20 / Final $25",
       "tags": [
@@ -5052,9 +5052,9 @@
       "time": "23:00-06:00",
       "venue": "TBA",
       "city": "Vancouver",
-      "description": "Stripped-back dub/deep house/techno from Montreal. Phase 1 live.",
+      "description": "Card dropped Dec 7: Ostrich (Montreal - dub/deep house/techno, releases on Courtesy of Balance/Opulence/Souvenir, recurring John Digweed support) + Fizch, Niki Disc (LIVE SET), Untorn. Sat Dec 12 23:00-06:00, venue still TBA (location drop expected day-of). Phase 1 $21.95 onsale, Phase 2 $27.45 / Phase 3 $32.95 upcoming, RA 2582099. Same night: Odd Company 5-10pm at Platform9 (stackable before), sub zero Vera Logdanidi, Goldeneyes.",
       "priority": "standard",
-      "price": "$21.95 Phase 1 InStock",
+      "price": "$21.95 Phase 1 (onsale)",
       "tags": [
         "deephouse",
         "dub",
@@ -5310,9 +5310,9 @@
       "time": "22:00-07:00",
       "venue": "TBA",
       "city": "Vancouver",
-      "description": "Boxing Day all-nighter, 3 stages, Vantek residents + friends (24 names incl kish, untorn, Marist, Goa Pete, BRNT). Techno. 19+.",
+      "description": "Boxing Day all-nighter, 3 stages, Vantek residents + friends (24 names incl kish, untorn, Marist, Goa Pete, BRNT). Techno. 19+. GA $21.95 single tier onsale (521 interested Dec 7); venue still TBA. Story push Dec 7: \"the date is approaching... resident DJs all night long, location TBA.\"",
       "priority": "standard",
-      "price": "$20+",
+      "price": "$21.95 GA incl fee (onsale Dec 7)",
       "tags": [
         "techno",
         "warehouse",
@@ -5561,7 +5561,7 @@
       "time": "23:59-06:00",
       "venue": "TBA",
       "city": "Vancouver",
-      "description": "Three crews, all-B2B night: C-Star b2b HEU, JP-91 (DK PAU b2b POPU), kish b2b MiiiW, LLUGCHA b2b Job Salazar. Techno. 19+.",
+      "description": "Three crews, all-B2B night: C-Star b2b HEU, JP-91 (DK PAU b2b POPU), kish b2b MiiiW, LLUGCHA b2b Job Salazar. Techno. 19+. First IG story push Dec 7 (poster: TUNNEL RAVE WINTER, secret location, sat-dec-19, midnight-late, $15 GA sticker). RA: GA $16.45 onsale, 70 interested Dec 7, sales close Sun Dec 20 6am. Same night: Merry Litmas @ RELIK 8pm (open decks after 2am) - stackable, Litmas early then tunnel from midnight.",
       "priority": "standard",
       "price": "$16.45 GA incl fee, single tier onsale",
       "tags": [
@@ -5853,9 +5853,9 @@
       "name": "Odd Company",
       "date": "2026-12-12",
       "time": "17:00-22:00",
-      "venue": "TBA (secret location, Vancouver)",
+      "venue": "Platform9, 390 Industrial Ave",
       "city": "Vancouver",
-      "description": "RainforestMusic (El Salvador-founded collective/label) social listening-dance gathering: warm basslines, lush melodies, shuffling house/techno, explicitly pitched as music-discovery + conversation. 18+. TIER FLIP Dec 6 eve: Early bird $17.05 CLOSED, GA $22.75 ONSALE, sales close day-of 17:00. Surfaced via casa_encasa_it story reshare (bloks platform9.yvr + rainforestmusic). Overlaps Goldeneyes 7pm; ends 22:00 as sub zero Vera Logdanidi gets going. Venue + lineup STILL TBA as of Dec 6 eve (page last updated 27d ago); reveal likely close to day-of.",
+      "description": "VENUE REVEALED Dec 7 (page updated same day): PLATFORM9, 390 Industrial Ave. Sat Dec 12 5-10pm. Lineup still TBA. Warm basslines/lush melodies between house and techno, conversation-forward early evening - stackable before Ostrich 11pm. Early bird $17.05 closed, GA $22.75 onsale, 26 interested. RA 2580828.",
       "priority": "watch",
       "price": "$22.75 GA (early bird closed)",
       "tags": [
@@ -5937,9 +5937,9 @@
       "time": "11:00 PM - 8:00 AM",
       "venue": "Gorg-O-Mish, 695 Smithe St",
       "city": "Vancouver",
-      "description": "BIG ONE ON BOXING DAY: Mathew Jonson LIVE (Wagon Repair/Cobblestone Jazz, hometown legend) + DJ D.DEE (Pacific Rhythm orbit) + Overland + Leon V. Special extended 11pm-8am session (normal afterhours is 2-8am). Tickets on AdmitONE but the link is NOT live yet - gorgomish.com only lists through Dec 20. Watch for the drop. THIRD Dec 26 option: collides with lullaby DDI (11pm-4am, free RSVP before midnight) and VANTEK 7yr. Strongest taste fit of the three. Calendar clear.",
-      "priority": "watch",
-      "price": "TBA (AdmitONE link pending)",
+      "description": "TICKETS NOW LIVE on AdmitONE (found Dec 7) - $25-$35+fees, CAPACITY 250, 19+. Set times: Leon V 11pm-12:30, MATHEW JONSON LIVE 12:30-4:30am (four-hour live set), DJ D.DEE & Overland 4:30-8am. Licensed until 2am, afterhours to 8am. Hometown return of the Wagon Repair/Cobblestone Jazz legend; D.DEE = Pacific Rhythm founder. 250 cap for this booking = real sellout risk, grab early. Third Dec 26 option (lullaby DDI free-RSVP 11pm-4am + VANTEK 7yr) and the strongest taste fit. Dec 26 calendar clear.",
+      "priority": "urgent",
+      "price": "$25-$35 + fees",
       "tags": [
         "afterhours",
         "melodic-techno",
@@ -5947,7 +5947,8 @@
         "vancouver-underground"
       ],
       "source_account": "pacificspirit (reshare of gorgomish)",
-      "found_at": "2026-12-07T16:45:48.464575+00:00"
+      "found_at": "2026-12-07T16:45:48.464575+00:00",
+      "ticket_url": "https://admitone.com/events/other/community/other/gorg-o-mish-presents-mathew-jonson-live-dj-d-dee-overland-leon-v/62PYJ1"
     },
     {
       "id": "city-of-the-sun-los-duendes-fox-cabaret-2027-01-21",
@@ -5967,7 +5968,105 @@
       ],
       "source_account": "foxcabaret story (losduendesmusic blok)",
       "found_at": "2026-12-07T16:45:48.464905+00:00"
+    },
+    {
+      "id": "undrgrnd-rebirth-merry-litmas-relik-2026-12-19",
+      "name": "UNDRGRND REBIRTH: Merry Litmas Function @ RELIK",
+      "date": "2026-12-19",
+      "time": "8:00 PM - late (open decks after 2AM)",
+      "venue": "RELIK, 5 W Hastings St (Pigeon Park corner)",
+      "city": "Vancouver",
+      "description": "The long-awaited undrgrnd_rebirth card. Fantom Freq b2b Rhiannon Roze (LA), Jennay Badger (Victoria), Orchiid, Kyross + mix comp winner. Bass house/garage/bassline/breaks/dubstep/techno. OPEN DECKS AFTER 2AM (his wanted-list column). 19+, tickets required, $25/$35 on gigpit. Note: eventbrite venue blob for RELIK now prints 5 West Hastings St, not 399 Carrall - same Pigeon Park corner. Dec 19 is cluster night (Brain Bath, Tunnel Rave, x3butterfly, Los Duendes, Behrad?); his cal has only Bon Iver pitchblack 5pm at Lobe - 8pm start stackable after it.",
+      "priority": "standard",
+      "price": "$25-$35",
+      "tags": [
+        "open decks",
+        "bass",
+        "garage",
+        "relik"
+      ],
+      "ticket_url": "https://gigpit.ca/shows/event:LKHYyFQR-Sw",
+      "source_account": "relik.events",
+      "found_at": "2026-12-07T20:48:21.517632+00:00"
+    },
+    {
+      "id": "road-to-northern-invasion-relik-2027-01-15",
+      "name": "Road to Northern Invasion 2027 (Alpha Squadron x Riddim YVR)",
+      "date": "2027-01-15",
+      "time": "10:00 PM - 3:00 AM",
+      "venue": "RELIK, 5 W Hastings St",
+      "city": "Vancouver",
+      "description": "Riddim/dubstep register, labeled honestly: Sylre b2b Chao, Hollowcore b2b VOXD, Rattkix, Lowjel b2b Oroka, Splizz. Harsher than his melodic profile but RELIK bass column + 19+ small room. EB InStock (no tiers closed at find). EB startDate prints 21:00 but poster says 10PM - poster is authority. Jan 15 calendar clear.",
+      "priority": "standard",
+      "price": "TBD (EB)",
+      "tags": [
+        "riddim",
+        "dubstep",
+        "relik",
+        "bass"
+      ],
+      "ticket_url": "https://RTNIRELIK.eventbrite.com",
+      "source_account": "relik.events",
+      "found_at": "2026-12-07T20:48:21.517992+00:00"
+    },
+    {
+      "id": "aerea-live-vantek-warehouse-2027-03-13",
+      "name": "AEREA (live) @ Vantek Warehouse",
+      "date": "2027-03-13",
+      "time": "TBA",
+      "venue": "Vantek Warehouse",
+      "city": "Vancouver",
+      "description": "Just announced via vantekgroup story. AEREA live set, March 13. Presale signup live now at laylo.com/aerea000/xWjtgO (email gate, no price yet). RA event expected. Mar 13 calendar clear. Watch for presale open.",
+      "priority": "watch",
+      "price": "TBD (presale signup open)",
+      "tags": [
+        "live electronic",
+        "warehouse",
+        "vantek"
+      ],
+      "ticket_url": "https://laylo.com/aerea000/xWjtgO",
+      "source_account": "vantekgroup",
+      "found_at": "2026-12-07T20:48:21.517997+00:00"
+    },
+    {
+      "id": "fox-cabaret-stardust-soiree-nye-2026-12-31",
+      "name": "Stardust Soiree - NYE at the Fox Cabaret",
+      "date": "2026-12-31",
+      "time": "8PM drag+standup comedy show; 10PM-3AM throwback dance party",
+      "venue": "Fox Cabaret, 2321 Main St",
+      "city": "Vancouver",
+      "description": "Fox NYE: early drag & standup 8-10pm, late-night throwback dance party w/ Common People DJs 10pm-3am, balloon drop at midnight. EB 2005051118871 InStock; story sticker claims early birds running out but thats marketing - no tier data read, price unresolved. FOURTH Dec 31 option (vs Midnight Cocktail urgent, No Point @ Platform9, VANTEK Countdown, Voulez-Vous Biltmore).",
+      "priority": "standard",
+      "price": "TBD",
+      "tags": [
+        "nye",
+        "throwback",
+        "fox cabaret",
+        "comedy"
+      ],
+      "ticket_url": "https://www.foxcabaret.com/monthly-calendar-list/nye202526-cpckc",
+      "source_account": "foxcabaret",
+      "found_at": "2026-12-07T20:48:21.518001+00:00"
+    },
+    {
+      "id": "nye-at-gorg-gorgomish-2026-12-31",
+      "name": "NYE at GORG (Gorg-O-Mish)",
+      "date": "2026-12-31",
+      "time": "11:00 PM",
+      "venue": "Gorg-O-Mish, 695 Smithe St",
+      "city": "Vancouver",
+      "description": "Found on gorgomish AdmitONE organizer page while resolving the Boxing Day link. Lineup unstated so far - given their December bookings (Jonson, D.DEE, Marcella, Dairy Free) worth watching for the lineup drop. FIFTH Dec 31 option. 11pm start, afterhours room so likely runs to 8am.",
+      "priority": "watch",
+      "price": "TBD",
+      "tags": [
+        "nye",
+        "afterhours",
+        "gorgomish"
+      ],
+      "ticket_url": "https://admitone.com/events/other/community/other/nye-at-gorg-dec-31st/ZRVMP2",
+      "source_account": "gorgomish",
+      "found_at": "2026-12-07T20:48:21.518003+00:00"
     }
   ],
-  "last_updated": "2026-12-07T16:45:48.464909+00:00"
+  "last_updated": "2026-12-08T00:47:54.227000+00:00"
 }
