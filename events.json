@@ -4871,13 +4871,13 @@
   {
    "id": "behrad-tehrani-all-night-long-platform9-2026-12-19",
    "name": "Behrad Tehrani: ALL NIGHT LONG",
-   "date": "2026-12-19",
-   "time": "22:00-04:00",
+   "date": "2026-12-18",
+   "time": "10:00pm-4:00am",
    "venue": "Platform9, 390 Industrial Ave",
    "city": "Vancouver",
-   "description": "Ride The Rave presents Behrad Tehrani open-to-close at Platform9, Funktion-One. Techno/euphoric. DATE CONTRADICTION STILL UNRESOLVED as of Dec 7 00:40: RA date field + JSON-LD = Fri Dec 18 22:00-04:00; flyer prose = Saturday Dec 19 10PM-LATE. Verify day-of before going. Phase 1 $15 STILL onsale Dec 7 (despite promoter 'only 5 left' story Dec 6 \u2014 marketing pressure); Phase 2 $20 / Final $25 upcoming. 39 interested. Dec 7 pm read: unchanged (field Fri Dec 18 22:00 vs prose Dec 19; Phase 1 $15 onsale, 40 interested).",
+   "description": "All-night-long set, Funktion-One. RA LISTING LIVE Dec 8: structured fields (startDate, endDate, sales-close Sat 5am) all say FRI DEC 18 10pm-4am and the RA page renders 'Fri 18 Dec' - but the promoter's own description prose says 'Saturday, December 19'. Date here follows the structured fields; the 18-vs-19 contradiction is now INSIDE the RA listing, unresolved by the promoter. Calendar Dec 18 eve clear. Same night as SUB ZERO Dane & ESB (Biltmore) and after the Lacrosse Party Zone.",
    "priority": "watch",
-   "price": "Phase 1 $15 (5 left Dec 6) / Phase 2 $20 / Final $25",
+   "price": "$15 Phase 1 (then $20/$25), InStock Dec 8",
    "tags": [
     "platform9",
     "techno",
@@ -5089,7 +5089,7 @@
    "time": "22:00-10:00",
    "venue": "TBA",
    "city": "Vancouver",
-   "description": "NYE 22:00-10:00, four stages, techno, 19+. Phase 1 $45 goes on sale Dec 1 11:00 PST. Alternative to Pacific Rhythm NYE (tracked urgent).",
+   "description": "NYE 22:00-10:00, four stages, techno, 19+. Phase 1 $45 goes on sale Dec 1 11:00 PST. Alternative to Pacific Rhythm NYE (tracked urgent). | Dec 8 story: 'PHASE 1 TICKETS: ALMOST GONE' (promoter claim; RA Phase 1 $45 still InStock, lineup + venue still TBA, 'more details coming soon').",
    "priority": "watch",
    "price": "$45 Phase 1 (on sale Dec 1 11am)",
    "tags": [
@@ -5192,24 +5192,6 @@
    "post_url": "https://www.instagram.com/p/DgawQAuEriL/",
    "source_account": "lobestudio_",
    "found_at": "2026-12-01T20:45:18.069419+00:00"
-  },
-  {
-   "id": "lobe-radio-play-deep-scarlet-2026-12-17",
-   "name": "Whats Deep Scarlet to a Dead Dog? radio play (Stuck Productions)",
-   "date": "2026-12-17",
-   "time": "7:30pm-11:30pm, showings 8pm + 9:30pm",
-   "venue": "Lobe Studio",
-   "city": "Vancouver",
-   "description": "Radio play release in full spatial audio. Stuck Productions = the OV4/$40 lawn chair visuals crew. Immersive column.",
-   "priority": "standard",
-   "price": "tickets via lobestudio bio link",
-   "tags": [
-    "immersive",
-    "spatial-audio"
-   ],
-   "post_url": "https://www.instagram.com/p/DgawQAuEriL/",
-   "source_account": "lobestudio_",
-   "found_at": "2026-12-01T20:45:18.069423+00:00"
   },
   {
    "id": "lobe-beetle-pinning-2026-12-06",
@@ -5367,7 +5349,7 @@
    "time": "10:00-14:00",
    "venue": "Mount Pleasant Vintage & Provisions, 67 W 6th Ave",
    "city": "Vancouver",
-   "description": "Daytime disco inside the vintage shop, holiday edition. Lineup poster tags ninamendoza + mvtyau. Dec 20 daytime calendar-clear (verified live, positive controls in range). Sofar boat Dec 20 is evening - stackable, not a clash.",
+   "description": "Daytime disco inside the vintage shop, holiday edition. Lineup poster tags ninamendoza + mvtyau. Dec 20 daytime calendar-clear (verified live, positive controls in range). Sofar boat Dec 20 is evening - stackable, not a clash. | LINEUP ANNOUNCED Dec 8: vancityevo + NINA MENDOZA (vinyl set) + djritaspirit, hosted by cazimi_houdini, Orasa coffee. 2-yr anniversary + last one of 2026. Tix in bio.",
    "priority": "watch",
    "price": "$17.53-$28.23 CAD",
    "tags": [
@@ -5483,12 +5465,12 @@
    "id": "dead-dog-radio-play-lobe-2026-12-17",
    "name": "Whats Deep Scarlet to a Dead Dog? - Stuck Productions radio play",
    "date": "2026-12-17",
-   "time": "7:30pm doors, showings 8pm + 9:30pm",
+   "time": "7:30 PM - 11:30 PM",
    "venue": "Lobe Studio, 713 E Hastings",
    "city": "Vancouver",
    "description": "Stuck Productions (OV4/CLOCKED IN visuals crew) release their radio play in full spatial audio on Lobe 4DSOUND system. $40 Lawn Chair reshared it: not to be missed. Calendar clear Dec 17.",
    "priority": "standard",
-   "price": "CA$21.93, live",
+   "price": "$21.93 all-in (eventbrite), InStock Dec 8",
    "tags": [
     "immersive",
     "spatial-audio",
@@ -5855,7 +5837,7 @@
    "time": "17:00-22:00",
    "venue": "Platform9, 390 Industrial Ave",
    "city": "Vancouver",
-   "description": "VENUE REVEALED Dec 7 (page updated same day): PLATFORM9, 390 Industrial Ave. Sat Dec 12 5-10pm. Lineup still TBA. Warm basslines/lush melodies between house and techno, conversation-forward early evening - stackable before Ostrich 11pm. Early bird $17.05 closed, GA $22.75 onsale, 26 interested. RA 2580828.",
+   "description": "VENUE REVEALED Dec 7 (page updated same day): PLATFORM9, 390 Industrial Ave. Sat Dec 12 5-10pm. Lineup still TBA. Warm basslines/lush melodies between house and techno, conversation-forward early evening - stackable before Ostrich 11pm. Early bird $17.05 closed, GA $22.75 onsale, 26 interested. RA 2580828. | Dec 8 story: back patio in play - dress warm/comfy. Poster: 5pm start, $22.75 GA, lineup still TBA on RA.",
    "priority": "watch",
    "price": "$22.75 GA (early bird closed)",
    "tags": [
@@ -6087,7 +6069,108 @@
    "ticket_url": "https://www.eventbrite.ca/e/2006100863686",
    "source_account": "lullabyyvr",
    "found_at": "2026-12-08T04:41:38.818592+00:00"
+  },
+  {
+   "id": "analog-015-vinyl-gorgomish-2026-12-12",
+   "name": "ANALOG 015: Marcella & Mike McSuede all-vinyl afterhours",
+   "date": "2026-12-12",
+   "time": "2:00am-8:00am (Fri night Dec 11 into Sat morning)",
+   "venue": "Gorg-O-Mish, 695 Smithe St",
+   "city": "Vancouver",
+   "description": "Afterhours all-vinyl set: every track off a record, 2 Technics, 1 room, PHONE-FREE dancefloor, no requests no digital. Marcella (deep house/Afro/Latin/minimal) + Mike McSuede (house/techno). ANALOG series #015. NOTE: this is the FRIDAY night party, not the Sat Dec 12 cluster; stacks after DJ Planet Express @ P9 Fri Dec 11. Heads up: Owala pickup is on his cal Sat 9am Coquitlam. Price unlisted on RA at find.",
+   "priority": "standard",
+   "price": "TBD",
+   "tags": [
+    "vinyl",
+    "afterhours",
+    "phone-free",
+    "house",
+    "techno"
+   ],
+   "ticket_url": "https://ra.co/events/2604173",
+   "source_account": "ra popular-in-vancouver sidebar (via platform9 RA page)",
+   "found_at": "2026-12-08T20:47:13.564730+00:00"
+  },
+  {
+   "id": "okonski-the-american-2027-03-28",
+   "name": "OKONSKI (Steve Okonski of Durand Jones & The Indications) + special guests",
+   "date": "2027-03-28",
+   "time": "doors 7:00pm",
+   "venue": "The American, 926 Main St",
+   "city": "Vancouver",
+   "description": "Soul-jazz/ambient piano trio on Colemine Records, tiny-room show presented by MODO-LIVE x The Plant x PACIFIC RHYTHM (pacific_rhythm pushed it to stories = strong co-sign). ON SALE FRI DEC 11 10:00AM - small venue, likely goes fast at onsale; price unpublished until then.",
+   "priority": "watch",
+   "price": "TBD (onsale Dec 11 10am)",
+   "tags": [
+    "jazz",
+    "soul",
+    "intimate",
+    "listening"
+   ],
+   "ticket_url": "https://www.ticketweb.ca/event/okonski-the-american-tickets/14437624",
+   "source_account": "pacific_rhythm",
+   "found_at": "2026-12-08T20:47:13.565156+00:00"
+  },
+  {
+   "id": "lucky-star-nye-lobe-2026-12-31",
+   "name": "LUCKY STAR \u2014 NYE by Lobe Studio",
+   "date": "2026-12-31",
+   "time": "9:00 PM - late",
+   "venue": "Lobe Studio, 713 E Hastings St",
+   "city": "Vancouver",
+   "description": "Lobe 4DSOUND NYE: two floors of music, soft club/ambient/amapiano/house with Cry Baby Hifi, Lucky Star DJs and AMA House Collective, curation/environment design by christabelle.club. TICKETS NOT LIVE YET (lobestudio.ca event page says save the date) - watch for the drop. Seventh Dec 31 option and the best taste fit of the set (spatial-sound listening room).",
+   "priority": "watch",
+   "price": "TBA (tickets not yet on sale)",
+   "tags": [
+    "nye",
+    "4dsound",
+    "listening",
+    "house",
+    "ambient"
+   ],
+   "post_url": "https://lobestudio.ca/new-events/nye-party",
+   "source_account": "lobestudio_",
+   "found_at": "2026-12-09T00:46:45.197365+00:00"
+  },
+  {
+   "id": "mood-ii-swing-mr-v-pearl-2027-01-15",
+   "name": "Mood II Swing & Mr. V \u2014 Nordic Trax 30th anniversary",
+   "date": "2027-01-15",
+   "time": "10:30 PM - 4:00 AM",
+   "venue": "The Pearl, 881 Granville St",
+   "city": "Vancouver",
+   "description": "NY house legends: Mood II Swing (John Ciafone, Vancouver debut) + Mr. V (Sole Channel/MAW) kick off Nordic Trax 30 years, with Thomas Workshop + Luke McKeehan. House/deep house. Tiers: early bird $33.80 CLOSED, 1st release $39.75 ONSALE, 2nd $45.75/final $51.70 upcoming - price ladder, no sellout markers. CLASH: Road to Northern Invasion at RELIK same night 10pm (different register - classic house vs bass/riddim).",
+   "priority": "watch",
+   "price": "$39.75 (1st release, incl RA fee)",
+   "tags": [
+    "house",
+    "vinyl-adjacent",
+    "pearl",
+    "nordic-trax"
+   ],
+   "ticket_url": "https://ra.co/events/2595054",
+   "source_account": "the.pearl.vancouver",
+   "found_at": "2026-12-09T00:46:45.197597+00:00"
+  },
+  {
+   "id": "grunt-indigiqueer-art-market-2026-12-12",
+   "name": "Creators Favourite Sluts \u2014 Two-Spirit/Indigiqueer Art Market",
+   "date": "2026-12-12",
+   "time": "1:00 PM - 7:00 PM",
+   "venue": "grunt gallery, #116-350 E 2nd Ave",
+   "city": "Vancouver",
+   "description": "Daytime art market at grunt gallery (artist-run, Mount Pleasant). Price/entry unlisted on the poster. Stacks cleanly BEFORE the Dec 12 evening cluster (Odd Company 5pm, Goldeneyes 7pm, Vera 9pm, Ostrich 11pm, Lullaby midnight).",
+   "priority": "standard",
+   "price": "unlisted",
+   "tags": [
+    "art-market",
+    "gallery",
+    "daytime",
+    "community"
+   ],
+   "source_account": "slicevancouver (gruntgallery reshare)",
+   "found_at": "2026-12-09T00:46:45.197602+00:00"
   }
  ],
- "last_updated": "2026-12-08T04:41:38.818994+00:00"
+ "last_updated": "2026-12-09T00:46:45.197604+00:00"
 }
