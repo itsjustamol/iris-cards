@@ -5899,7 +5899,7 @@
    "time": "11:00 PM - 8:00 AM",
    "venue": "Gorg-O-Mish, 695 Smithe St",
    "city": "Vancouver",
-   "description": "TICKETS NOW LIVE on AdmitONE (found Dec 7) - $25-$35+fees, CAPACITY 250, 19+. Set times: Leon V 11pm-12:30, MATHEW JONSON LIVE 12:30-4:30am (four-hour live set), DJ D.DEE & Overland 4:30-8am. Licensed until 2am, afterhours to 8am. Hometown return of the Wagon Repair/Cobblestone Jazz legend; D.DEE = Pacific Rhythm founder. 250 cap for this booking = real sellout risk, grab early. Third Dec 26 option (lullaby DDI free-RSVP 11pm-4am + VANTEK 7yr) and the strongest taste fit. Dec 26 calendar clear.",
+   "description": "TICKETS NOW LIVE on AdmitONE (found Dec 7) - $25-$35+fees, CAPACITY 250, 19+. Set times: Leon V 11pm-12:30, MATHEW JONSON LIVE 12:30-4:30am (four-hour live set), DJ D.DEE & Overland 4:30-8am. Licensed until 2am, afterhours to 8am. Hometown return of the Wagon Repair/Cobblestone Jazz legend; D.DEE = Pacific Rhythm founder. 250 cap for this booking = real sellout risk, grab early. Third Dec 26 option (lullaby DDI free-RSVP 11pm-4am + VANTEK 7yr) and the strongest taste fit. Dec 26 calendar clear. [tier read Dec 10 12:45pm: first tier 18/25 left (7 sold), GA tier 250/250 untouched, ~$25-35+fees, no sold-out markers \u2014 ample inventory, ladder not a sellout clock]",
    "priority": "urgent",
    "price": "$25-$35 + fees",
    "tags": [
@@ -6382,7 +6382,28 @@
    ],
    "source_account": "bar.gobo",
    "found_at": "2026-12-10T08:43:32.899494+00:00"
+  },
+  {
+   "id": "sofar-surrey-rooftop-hot-chocolate-2026-12-11",
+   "name": "Sofar Sounds: Up on The Rooftop (hot chocolate bar, living-room rooftop)",
+   "date": "2026-12-11",
+   "time": "7:30pm doors, 8:00pm show, 2hrs",
+   "venue": "Secret living-room rooftop, address revealed ~36h before (nearest station Surrey Central)",
+   "city": "Surrey",
+   "description": "Cozy winter Sofar: 3 secret acoustic artists, covered rooftop terrace with fire + hot chocolate bar between sets. CA$40, not sold out at find (Thu 12:45pm). No alcohol, bring-your-own cushion. Easy run from Abbotsford via Surrey Central. Calendar clear after 1pm Fri.",
+   "priority": "standard",
+   "price": "CA$40",
+   "tags": [
+    "sofar",
+    "secret-location",
+    "intimate",
+    "acoustic",
+    "rooftop"
+   ],
+   "ticket_url": "https://www.sofarsounds.com/events/67844",
+   "source_account": "sofarvancouver",
+   "found_at": "2026-12-10T20:46:35.984015+00:00"
   }
  ],
- "last_updated": "2026-12-10T08:43:32.899726+00:00"
+ "last_updated": "2026-12-10T20:46:35.984215+00:00"
 }
