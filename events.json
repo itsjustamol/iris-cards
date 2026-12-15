@@ -4432,9 +4432,9 @@
       "time": "10:00pm-4:00am",
       "venue": "Platform9, 390 Industrial Ave",
       "city": "Vancouver",
-      "description": "[run426 Dec 12 20:47 PST] Corroborated by ride.therave story reshare w/ RA 2589581 link sticker: card reads Friday December 18th, BEHRAD TEHRANI ALL NIGHT LONG, PLATFORM9, FUNKTION-ONE. DATE SETTLED: promoter's own dated story card (ride.therave Dec 8) burns in FRIDAY, DECEMBER 18TH, 10PM-LATE, Platform9 390 Industrial Ave - agrees with RA structured fields; the 'Saturday Dec 19' prose is dead. Funktion-One. TIERS (RA 2589581 iframe Dec 8 eve): Phase 1 $15 closed (story card says SOLD OUT), Phase 2 $20 ONSALE, Final $25 upcoming. Selling through - not a price-ladder-only read. Stackable: Lacrosse Dec 18 early (1 spot, urgent) then this 10pm. Cal Dec 18 eve clear.",
+      "description": "[run426 Dec 12 20:47 PST] Corroborated by ride.therave story reshare w/ RA 2589581 link sticker: card reads Friday December 18th, BEHRAD TEHRANI ALL NIGHT LONG, PLATFORM9, FUNKTION-ONE. DATE SETTLED: promoter's own dated story card (ride.therave Dec 8) burns in FRIDAY, DECEMBER 18TH, 10PM-LATE, Platform9 390 Industrial Ave - agrees with RA structured fields; the 'Saturday Dec 19' prose is dead. Funktion-One. TIERS (RA 2589581 iframe Dec 8 eve): Phase 1 $15 closed (story card says SOLD OUT), Phase 2 $20 ONSALE, Final $25 upcoming. Selling through - not a price-ladder-only read. Stackable: Lacrosse Dec 18 early (1 spot, urgent) then this 10pm. Cal Dec 18 eve clear. | [run436 Dec 14 12:45 PST] ride.therave story poster: 'LIMITED $11 EARLY ENTRY TICKETS — NOW AVAILABLE' — a NEW cheap tier below the Dec 8 Phase 2 $20. If he wants this night, grab the $11 early entry now.",
       "priority": "watch",
-      "price": "$15 Phase 1 (then $20/$25), InStock Dec 8",
+      "price": "$11 limited early entry LIVE Dec 14 (was Phase 2 $20 / Final $25)",
       "tags": [
         "platform9",
         "techno",
@@ -4641,12 +4641,12 @@
     },
     {
       "id": "vantek-countdown-2027-2026-12-31",
-      "name": "VANTEK: Countdown 2027 — NYE, 4 stages, 12 hours",
+      "name": "VANTEK: Countdown 2027 — NYE, 4 stages w/ Capsule Format, Cynikil, Ruffneck Sound 604",
       "date": "2026-12-31",
       "time": "22:00-10:00",
       "venue": "TBA",
       "city": "Vancouver",
-      "description": "NYE 22:00-10:00, four stages, techno, 19+. Phase 1 $45 goes on sale Dec 1 11:00 PST. Alternative to Pacific Rhythm NYE (tracked urgent). | Dec 8 story: 'PHASE 1 TICKETS: ALMOST GONE' (promoter claim; RA Phase 1 $45 still InStock, lineup + venue still TBA, 'more details coming soon').",
+      "description": "NYE 22:00-10:00, four stages, techno, 19+. Phase 1 $45 goes on sale Dec 1 11:00 PST. Alternative to Pacific Rhythm NYE (tracked urgent). | Dec 8 story: 'PHASE 1 TICKETS: ALMOST GONE' (promoter claim; RA Phase 1 $45 still InStock, lineup + venue still TBA, 'more details coming soon'). | [run436 Dec 14] LINEUP + COLLECTIVES PUBLISHED (feed post Dg8OSZ3TIrm): Vantek x @capsule.format x @cynikil_official x @ruffnecksound604x, each collective takes a stage. 27 names incl Behrad Tehrani, Kardano, Cataria, Chrissyes, Javi Popu, Goapete. Venue still TBA. Tickets on RA 2594259 (RA blocked 8 runs — tier state unread).",
       "priority": "watch",
       "price": "$45 Phase 1 (on sale Dec 1 11am)",
       "tags": [
@@ -4903,10 +4903,10 @@
       "id": "morning-disco-23-mpvp-2026-12-20",
       "name": "Morning Disco #23 - holiday edition",
       "date": "2026-12-20",
-      "time": "10:00-14:00",
+      "time": "11:00-15:00 (eventbrite DISPLAYED time 11 AM - 3 PM + summary 'Doors 11:00 AM'; earlier 10-2 read was the JSON-LD -07:00 offset bug)",
       "venue": "Mount Pleasant Vintage & Provisions, 67 W 6th Ave",
       "city": "Vancouver",
-      "description": "Daytime disco inside the vintage shop, holiday edition. Lineup poster tags ninamendoza + mvtyau. Dec 20 daytime calendar-clear (verified live, positive controls in range). Sofar boat Dec 20 is evening - stackable, not a clash. | LINEUP ANNOUNCED Dec 8: vancityevo + NINA MENDOZA (vinyl set) + djritaspirit, hosted by cazimi_houdini, Orasa coffee. 2-yr anniversary + last one of 2026. Tix in bio.",
+      "description": "Daytime disco inside the vintage shop, holiday edition. Lineup poster tags ninamendoza + mvtyau. Dec 20 daytime calendar-clear (verified live, positive controls in range). Sofar boat Dec 20 is evening - stackable, not a clash. | LINEUP ANNOUNCED Dec 8: vancityevo + NINA MENDOZA (vinyl set) + djritaspirit, hosted by cazimi_houdini, Orasa coffee. 2-yr anniversary + last one of 2026. Tix in bio. | [run436 Dec 14] CLASH NOTE: calendar now holds 'The Book Club x SPACE OUT - Lobe Studio' Sun Dec 20 12:00 — overlaps. Also beachbuoy solstice dip Dec 20 (time TBC). Dec 20 is stacking up; card should say pick.",
       "priority": "watch",
       "price": "$17.53-$28.23 CAD",
       "tags": [
@@ -5499,7 +5499,7 @@
       "time": "8pm poster / 9pm gigpit (sources disagree), open decks after 2am",
       "venue": "RELIK, 5 W Hastings St (Pigeon Park corner)",
       "city": "Vancouver",
-      "description": "DEADLINE: tier 2 (~$29) opens Sun Dec 13 11:00am, ends Tue Dec 15 11:00am, then $33.59. LINEUP NOW CONFIRMED: Fantom Freq b2b Rhiannon Roze (LA), Jennay Badger (Victoria), Orchiid, Kyross, + mix-comp winner pre-show opener battle (judged by venue owners) + OPEN DECKS after 2am w/ sign-up sheet. Bass house/garage/bassline/breaks/dubstep/techno. Secret warehouse near Pigeon Park (= RELIK), address sent day-of to ticket holders, 19+ w/ 2 ID. Note: poster says 8pm, gigpit says 9pm. [RE-VERIFIED Dec 14 04:45 PST on gigpit: GA Tier 2 $28.75 (+$1.25 fee) STILL LIVE, tier 1 sales ended, tier 3 $33.59 'Sales start Tuesday Dec 15 11:00am' — confirming tier 2 closes Tue 11am. ~30h left at the cheap price.]",
+      "description": "DEADLINE: tier 2 (~$29) opens Sun Dec 13 11:00am, ends Tue Dec 15 11:00am, then $33.59. LINEUP NOW CONFIRMED: Fantom Freq b2b Rhiannon Roze (LA), Jennay Badger (Victoria), Orchiid, Kyross, + mix-comp winner pre-show opener battle (judged by venue owners) + OPEN DECKS after 2am w/ sign-up sheet. Bass house/garage/bassline/breaks/dubstep/techno. Secret warehouse near Pigeon Park (= RELIK), address sent day-of to ticket holders, 19+ w/ 2 ID. Note: poster says 8pm, gigpit says 9pm. [RE-VERIFIED Dec 14 04:45 PST on gigpit: GA Tier 2 $28.75 (+$1.25 fee) STILL LIVE, tier 1 sales ended, tier 3 $33.59 'Sales start Tuesday Dec 15 11:00am' — confirming tier 2 closes Tue 11am. ~30h left at the cheap price.] | [run436] vanopendecks reshare: DJ COMP TONIGHT (Mon Dec 14) for an opening slot this weekend — DM @relik.events for details. Open-decks column: if amol wants a slot, tonight is the entry.",
       "priority": "urgent",
       "price": "tier 2 $28.75 (on sale TODAY Sun Dec 13 11am, ends Tue Dec 15 11am), then tier 3 $33.59. tier 1 $25 ended Dec 12 11:30pm",
       "tags": [
@@ -5539,9 +5539,9 @@
       "time": "TBA",
       "venue": "Vantek Warehouse",
       "city": "Vancouver",
-      "description": "ONSALE IS LIVE (read Dec 11 12:40pm PST): Phase 1 $55 onsale, Phases 2/3/Final ($67.50/$77.50/$90) upcoming, zero sold-out markers. Sat Mar 13 2027 23:00-06:00, Vantek Warehouse 1201 Franklin St. Berlin/Madrid live-vocal techno duo (Al + Caar), Vancouver debut. Price ladder not a sellout clock, but Phase 1 is the cheap window.",
+      "description": "ONSALE IS LIVE (read Dec 11 12:40pm PST): Phase 1 $55 onsale, Phases 2/3/Final ($67.50/$77.50/$90) upcoming, zero sold-out markers. Sat Mar 13 2027 23:00-06:00, Vantek Warehouse 1201 Franklin St. Berlin/Madrid live-vocal techno duo (Al + Caar), Vancouver debut. Price ladder not a sellout clock, but Phase 1 is the cheap window. | Dec 14 story card: \"PHASE 1: 70% SOLD OUT\".",
       "priority": "watch",
-      "price": "$55 Phase 1 (live now; ladder to $90)",
+      "price": "$55 Phase 1 — 70% SOLD OUT per vantek story card Dec 14 (ladder to $90)",
       "tags": [
         "live electronic",
         "warehouse",
@@ -6033,7 +6033,7 @@
       "time": "12:00am-5:00am entering Fri Dec 18 (= Thursday night Dec 17) - RESOLVED by jasspass countdown Dec 12",
       "venue": "SECRET LOCATION",
       "city": "Vancouver",
-      "description": "Bass music + house multi-genre night, secret location, 19+, harm reduction + bar on site, $20 via JassPass PLUS a $10 membership fee required at the venue ($30 real all-in). TIME RESOLVED Dec 12 run421: the live jasspass countdown (5d23h at Dec 12 00:47 PST) lands Dec 18 00:00, i.e. THURSDAY night Dec 17 into Friday morning. Location emailed to ticket holders 8PM the night of. Organizer on jasspass is Vancouver Rave Community (11 events, 317 members). Working jasspass URL: jasspass.com/event/6b17cdbba06f056997ae66c4 (promoCode CRVS via @ceerrvs linktree).",
+      "description": "Bass music + house multi-genre night, secret location, 19+, harm reduction + bar on site, $20 via JassPass PLUS a $10 membership fee required at the venue ($30 real all-in). TIME RESOLVED Dec 12 run421: the live jasspass countdown (5d23h at Dec 12 00:47 PST) lands Dec 18 00:00, i.e. THURSDAY night Dec 17 into Friday morning. Location emailed to ticket holders 8PM the night of. Organizer on jasspass is Vancouver Rave Community (11 events, 317 members). Working jasspass URL: jasspass.com/event/6b17cdbba06f056997ae66c4 (promoCode CRVS via @ceerrvs linktree). | Dec 14 run437: organizer = send.it.events + Vancouver Rave Community (319 members, 11 events). Likely the SAME party as the GLO 5-year anniversary (see glo-5year entry). JSON-LD eventStatus=EventCancelled vs live render countdown + Get Tickets $20 InStock — contradictory, unsettled.",
       "priority": "standard",
       "price": "$20 + $10 membership",
       "tags": [
@@ -6094,16 +6094,17 @@
       "time": "listed DEC 18TH 12AM-LATE - same midnight ambiguity class as LAUNCHPAD, unresolved",
       "venue": "SECRET VANCOUVER LOCATION (emailed to ticket holders)",
       "city": "Vancouver",
-      "description": "Just Gonna Send It - 5 year GLO anniversary by Send It Events x Vancouver Rave Community. Ugly christmas sweaters encouraged, secret location emailed to ticket holders. TICKET LINK UNRESOLVED - the GET YOUR TICKETS sticker lives on the origin story (reshare carried no link; @senditevents handle is empty, not on VRC or ceerrvs linktrees). POSSIBLY THE SAME PARTY as LAUNCHPAD (both VRC-orbit, both secret-location, both listed Dec 18 12am) - do not treat as two confirmed separate events until a distinct GLO ticket page surfaces. Likely bass/EDM-leaning register (VRC orbit) - label honestly. Watch vanravecommunity + ceerrvs stories for the link. [run422 Dec 12 ~04:50 PST] Ticket-channel chase: VRC 00:45 story shows a GET YOUR TICKETS sticker but carries NO link sticker (screenshot of the origin story). Origin @send.it.events (dotted handle; run421 checked wrong @senditevents) is PRIVATE; its linktree lists only UTS26.eventbrite.ca = Under The Stars fest, PAST Aug 2026; EB organizer senditevents-34193445285 = NOTHING UPCOMING (81 past). So GLO is NOT EB-ticketed. Their PROPER weekly is PRIVATE EVENT / WHATSAPP FOR DETAILS - GLO likely DM/WhatsApp or jasspass gated. GLO-vs-LAUNCHPAD identity still open. Keep watching VRC/ceerrvs stories.",
+      "description": "TICKET CHANNEL RESOLVED Dec 14 16:45: the GLO card's \"GET THEM NOW\" link sticker (ceerrvs original story) goes to www.ceerrvs.com/tickets-events, whose ONLY Dec 18 row is LAUNCHPAD (Fri Dec 18 12AM, secret location, send.it.events + Vancouver Rave Community, jasspass $20 + $10 membership). Same date/start/promoters as the GLO 5-year card — GLO anniversary and Launchpad appear to be THE SAME PARTY (poster name vs listing name). Not 100% settled; treat the jasspass listing as the buy channel. CAVEAT: the jasspass JSON-LD reads eventStatus=EventCancelled while the live page renders a countdown + Get Tickets + $20 InStock — contradiction, re-verify before the 9am card. Ugly xmas sweaters encouraged, location emailed to ticket holders. Card says \"5 DAYS TO GO\" (Dec 14).",
       "priority": "watch",
-      "price": "TBD",
+      "price": "$20 + $10 membership (via Launchpad jasspass listing — see description)",
       "tags": [
         "rave",
         "secret location",
         "bass"
       ],
       "source_account": "vanravecommunity (reshare of ceerrvs)",
-      "found_at": "2026-12-12T08:47:48.611072+00:00"
+      "found_at": "2026-12-12T08:47:48.611072+00:00",
+      "ticket_url": "https://www.jasspass.com/event/6b17cdbba06f056997ae66c4?promoCode=CRVS"
     },
     {
       "id": "19hz-crush3d-2026-12-12",
@@ -6584,7 +6585,89 @@
       "post_url": "https://www.instagram.com/p/Dg7Dbd_jbGc/",
       "source_account": "slicevancouver",
       "found_at": "2026-12-14T12:45:25.245754+00:00"
+    },
+    {
+      "id": "oddity-soma-district-groove-platform9-2026-12-19",
+      "name": "Oddity Project x Soma Music Hub x District Groove @ Platform 9",
+      "date": "2026-12-19",
+      "time": "night (set times TBA), afters at Soma Music Hub",
+      "venue": "Platform 9, 390 Industrial Ave",
+      "city": "Vancouver",
+      "description": "Three collectives, one night: house music, rolling grooves — LEON V, MARCS b2b SOOPIE, KARDANO. Afterparty continues at @somamusichub into the early hours. LIMITED FREE RSVP. RSVP channel: bio link ra.co/events/2607722 (UNVERIFIED — RA Cloudflare-blocked 8 consecutive runs; bio also reads 2027 - LOADING so confirm the RA id is this event before quoting). Joins the crowded Dec 19 fork: Bon Iver 5pm held, Merry Litmas 8/9pm, Feliz Navidad 10pm, Tunnel Rave midnight — this one is FREE and stackable with Litmas early. Posted Dec 14 11:30am, found same day.",
+      "priority": "watch",
+      "price": "FREE (limited RSVP)",
+      "tags": [
+        "house",
+        "platform9",
+        "free",
+        "soma",
+        "collectives"
+      ],
+      "post_url": "https://www.instagram.com/p/Dg8KWjnTtQQ/",
+      "ticket_url": "https://ra.co/events/2607722",
+      "source_account": "oddityprojectclub",
+      "found_at": "2026-12-14T20:47:34.658682+00:00"
+    },
+    {
+      "id": "westcoast-bass-vancity-relik-2026-12-28",
+      "name": "WESTCOAST BASS Vancity Tour — Pajio, Leftcoast, Doc.Bos, JLK",
+      "date": "2026-12-28",
+      "time": "22:00-03:00",
+      "venue": "poster: LOCATION TBA DAY OF; eventbrite venue blob: 399 Carrall St (Pigeon Park = RELIK room)",
+      "city": "Vancouver",
+      "description": "RELIK-hosted bass night: drum&bass / UKG / dubstep / ragga step. PAJIO (Denman Island), LEFTCOAST (Texada Island), DOC.BOS (Van/UK), JLK (Van/UK) + special guest THE SHAMAN. 19+. Island-DJ tour register, DIY room. Ticket link decoded from the poster QR (CoreImage). Calendar Dec 28 clear (82-line read, positive controls in range). Mon Dec 28 — quiet week between DDI Dec 26 and NYE.",
+      "priority": "standard",
+      "price": "$17.53-$28.23 CAD all-in (InStock Dec 14)",
+      "tags": [
+        "relik",
+        "dnb",
+        "ukg",
+        "dubstep",
+        "bass"
+      ],
+      "post_url": "https://www.instagram.com/relik.events/",
+      "ticket_url": "https://www.eventbrite.com/e/westcoast-bass-vancity-tour-pajio-leftcoast-docbos-jlk-tickets-2006371268474",
+      "source_account": "relik.events",
+      "found_at": "2026-12-14T20:47:34.659068+00:00"
+    },
+    {
+      "id": "perreodise-dec18-2026-12-18",
+      "name": "PERREODISE — hyperperreo/latin rave (DJ Sabi, Chaac-al b2b 5000 BPM, Sayo, Dali b2b BVDAB, Ethnicdad, El Angel Exterminador)",
+      "date": "2026-12-18",
+      "time": "10pm-late",
+      "venue": "\"up the stairs\" — venue unconfirmed, likely The Closet (diy_rave orbit)",
+      "city": "Vancouver",
+      "description": "Hyperperreo / latin rave / baile funk / dembow community party. Visuals by Clara, gogos Dali/Rafa Lunar/Attomic. Honest register note: perreo/baile funk, not his melodic-organic column, but it is the intimate underground community register and Ethnicdad + El Angel Exterminador are known diy_rave/Sub Zero orbit names. No ticket link found yet — story poster only (vanravecommunity reshare). Dec 18 is fork night: MLS Cup 7pm + Behrad $11 + Sub Zero + GLO/Launchpad + RIDDIM.",
+      "priority": "standard",
+      "price": "TBD (no link on poster)",
+      "source_account": "vanravecommunity",
+      "tags": [
+        "latin-rave",
+        "underground",
+        "community",
+        "dec18-fork"
+      ],
+      "found_at": "2026-12-15T00:48:07.371000+00:00"
+    },
+    {
+      "id": "plur-kinky-santa-ball-2026-12-19",
+      "name": "PLUR Productions: Kinky Santa Ball at PLURAL (secret location)",
+      "date": "2026-12-19",
+      "time": "9:30pm",
+      "venue": "Secret location (emailed to ticket holders)",
+      "city": "Vancouver",
+      "description": "PLUR Productions rave, kinky-santa dress theme — label honestly: community rave register with a kink/costume theme, not a fetish club night per the EB copy. Listed on ceerrvs.com hub alongside Litmas. One tier shows sales end soon. NOTE Dec 19 is the most crowded fork night on the board (Bon Iver 5pm held, Litmas, Feliz Navidad, Tunnel Rave, free Oddity P9, x3butterfly, Los Duendes, Brain Bath, Techno Bunker).",
+      "priority": "standard",
+      "price": "$28.07-$86.73 CAD (InStock Dec 14, one tier sales-end-soon)",
+      "ticket_url": "https://www.eventbrite.ca/e/plur-kinky-santa-ball-tickets-2004525101539",
+      "source_account": "ceerrvs",
+      "tags": [
+        "rave",
+        "secret-location",
+        "dec19-fork"
+      ],
+      "found_at": "2026-12-15T00:48:07.382691+00:00"
     }
   ],
-  "last_updated": "2026-12-14T12:45:25.245758+00:00"
+  "last_updated": "2026-12-15T00:48:07.382715+00:00"
 }
