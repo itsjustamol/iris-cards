@@ -6202,9 +6202,9 @@
       "name": "Zulan",
       "date": "2026-12-17",
       "time": "7pm",
-      "venue": "Commodore Ballroom",
+      "venue": "Celebrities Nightclub (MOVED from Commodore Ballroom)",
       "city": "Vancouver",
-      "description": "Zulan @ Commodore Ballroom (Vancouver, BC) house",
+      "description": "Zulan (house) Thu Dec 17 - VENUE MOVED to Celebrities, all tickets honored at the new location (celebrities_van + blueprintevents co-post DgvTC89l-LW, caught run450). Originally Commodore Ballroom.",
       "priority": "standard",
       "price": "",
       "tags": [
@@ -6716,7 +6716,7 @@
       "time": "evening, time TBC - check @inner_tapes / @ble___ach stories day-of",
       "venue": "BLEACH, 611 Gore Ave, Chinatown",
       "city": "Vancouver",
-      "description": "[run448 Dec 16 12:45 PST] STILL no time posted at 12:45 day-of - inner_tapes' only new story was an After Sessions afterhours reshare (tracked separately), ble___ach tray silent. If no card by the 16:37 run, treat the taco night as unconfirmed for tonight. || Casual listening-room hang: Los Gueros tortillas / tacos by @tacophonica, @electrocabbage_dj spinning, inner_tapes crew. BLEACH = the RENAMED bleachstudios.xyz (dead-listed since Aug) - now @ble___ach, a hi-fi listening room at 611 Gore Ave (\"Form, food, space, and memory\"), amol already follows it. Exactly the had-to-know-someone column: announced only via inner_tapes story, nothing on any grid. Wed Dec 16 - his evening is clear (work ends 4:30pm; Mobb Deep at the Pearl same night is the alternative). || [run445 Dec 16 00:45 PST] TODAY. Still NO time posted - zero stories from inner_tapes AND ble___ach through Tue midnight. Day-of story check continues (next runs). Same-night Pearl alternative detail (post Dg8HPxWmAdI): Mobb Deep = Havoc + Big Noyd + DJ Les, w/ Junk/Flipout/Rhek, doors 7pm. Third option: Amber Bottles & B-Sides 7:30-11 w/ jcamp4242 (story card re-confirmed).",
+      "description": "[run448 Dec 16 12:45 PST] STILL no time posted at 12:45 day-of - inner_tapes' only new story was an After Sessions afterhours reshare (tracked separately), ble___ach tray silent. If no card by the 16:37 run, treat the taco night as unconfirmed for tonight. || Casual listening-room hang: Los Gueros tortillas / tacos by @tacophonica, @electrocabbage_dj spinning, inner_tapes crew. BLEACH = the RENAMED bleachstudios.xyz (dead-listed since Aug) - now @ble___ach, a hi-fi listening room at 611 Gore Ave (\"Form, food, space, and memory\"), amol already follows it. Exactly the had-to-know-someone column: announced only via inner_tapes story, nothing on any grid. Wed Dec 16 - his evening is clear (work ends 4:30pm; Mobb Deep at the Pearl same night is the alternative). || [run445 Dec 16 00:45 PST] TODAY. Still NO time posted - zero stories from inner_tapes AND ble___ach through Tue midnight. Day-of story check continues (next runs). Same-night Pearl alternative detail (post Dg8HPxWmAdI): Mobb Deep = Havoc + Big Noyd + DJ Les, w/ Junk/Flipout/Rhek, doors 7pm. Third option: Amber Bottles & B-Sides 7:30-11 w/ jcamp4242 (story card re-confirmed). CONFIRMED ON day-of (run450 triaging run449 orphan): electrocabbage_dj story 13:32 Dec 16 reshared by inner_tapes reads \"Tonight with @tacophonica friends at @ble___ach. Bring your records!\" - bring-your-records format, NO start time ever printed on any channel.",
       "priority": "watch",
       "price": "TBC (likely cheap/free entry, pay for tacos)",
       "tags": [
@@ -6936,7 +6936,155 @@
       ],
       "source_account": "dandelionrecords story",
       "found_at": "2026-12-16T20:42:43.166556+00:00"
+    },
+    {
+      "id": "inside-voices-boxing-day-opening-2026-12-26",
+      "name": "INSIDE VOICES opening - Boxing Day Party (new Pacific Rhythm-orbit bar)",
+      "date": "2026-12-26",
+      "time": "5:00 PM - 2:00 AM",
+      "venue": "Inside Voices, basement of The American, 926 Main St",
+      "city": "Vancouver",
+      "description": "A brand-new bar from the pacificspirit / pacific_rhythm / bar.gobo orbit opens with a Boxing Day party. $0 cover, come early stay late. First-party: bio reads basement of The American, 926 Main St; site insidevoices.bar; followed by pacificspirit and bar.gobo. 5pm start stacks BEFORE the Dec 26 night fork (Lullaby DDI urgent, Mathew Jonson @ Gorg afterhours, Vantek 7yr, Nest 3). Free walk-in, no sellout risk.",
+      "priority": "watch",
+      "price": "$0 cover",
+      "tags": [
+        "new-venue",
+        "pacific-rhythm-orbit",
+        "boxing-day",
+        "free"
+      ],
+      "source_account": "insidevoicesbar",
+      "found_at": "2026-12-17T04:43:24.720042+00:00"
+    },
+    {
+      "id": "bleach-open-decks-2026-12-17",
+      "name": "BLEACH Listening Room: OPEN DECKS tonight",
+      "date": "2026-12-17",
+      "time": "evening (room register; no time printed on card)",
+      "venue": "BLEACH, 611 Gore Ave, Chinatown",
+      "city": "Vancouver",
+      "description": "TONIGHT: first dated OPEN DECKS at BLEACH ever caught - from their first-ever weekly program card (story, posted Wed 21:06). Open decks is explicitly on the wanted list; BLEACH joins RELIK (also Thursdays) as a walk-in source. Same card: Fri 18 = yuya61hz, Sat 19 = donnacrooner. Small plates (Middle Eastern/South Asian heritage) + natural wines. Walk-in, no ticket, no cover printed - no sellout urgency, but tonight-only. NOTE tonight is dense: Nina Mendoza at Amber 7pm-12am, RELIK open decks 7pm, gobo w/ Randal, Sofar Blues & Soul $38.",
+      "priority": "watch",
+      "price": "no cover printed",
+      "tags": [
+        "open-decks",
+        "listening-room",
+        "chinatown"
+      ],
+      "source_account": "ble___ach",
+      "found_at": "2026-12-17T08:42:50.590989+00:00"
+    },
+    {
+      "id": "bleach-yuya61hz-2026-12-18",
+      "name": "BLEACH: yuya61hz selects",
+      "date": "2026-12-18",
+      "time": "evening",
+      "venue": "BLEACH, 611 Gore Ave, Chinatown",
+      "city": "Vancouver",
+      "description": "From BLEACH weekly program card. Fri Dec 18 is already the densest fork of the week (Seinfeld 16:15 accepted, gobo Dandelion 6-11, MLS TBD, Behrad, LAUNCHPAD, RIDDIM, PERREODISE...). Walk-in listening room.",
+      "priority": "standard",
+      "price": "no cover printed",
+      "tags": [
+        "listening-room",
+        "vinyl"
+      ],
+      "source_account": "ble___ach",
+      "found_at": "2026-12-17T08:42:50.591232+00:00"
+    },
+    {
+      "id": "bleach-donnacrooner-2026-12-19",
+      "name": "BLEACH: donnacrooner selects",
+      "date": "2026-12-19",
+      "time": "evening",
+      "venue": "BLEACH, 611 Gore Ave, Chinatown",
+      "city": "Vancouver",
+      "description": "From BLEACH weekly program card. Sat Dec 19 evening already packed (Bon Iver Lobe 17:00, Fortune 19-23, Techno Bunker midnight / SOM> P9, Feliz Navidad 10pm, + gobo scottw 8pm). Walk-in.",
+      "priority": "standard",
+      "price": "no cover printed",
+      "tags": [
+        "listening-room",
+        "vinyl"
+      ],
+      "source_account": "ble___ach",
+      "found_at": "2026-12-17T08:42:50.591236+00:00"
+    },
+    {
+      "id": "bar-gobo-randal-2026-12-17",
+      "name": "bar gobo: Thursday Night w/ Randal",
+      "date": "2026-12-17",
+      "time": "evening (gobo hours 5-11pm)",
+      "venue": "bar gobo, 237 Union St",
+      "city": "Vancouver",
+      "description": "TONIGHT: gobo story (Wed 22:04) - Thursday Night w/ Randal, photo shot in a record shop (crate-digging frame, Nyahbinghi LP). No handle given for Randal, could not resolve - gobo books significant selectors quietly, so unknown name is not evidence of a minor night. No cover (gobo pattern), story-only as always.",
+      "priority": "watch",
+      "price": "no cover (gobo pattern)",
+      "tags": [
+        "vinyl",
+        "listening-bar",
+        "no-cover"
+      ],
+      "source_account": "bar.gobo",
+      "found_at": "2026-12-17T08:42:50.591239+00:00"
+    },
+    {
+      "id": "bar-gobo-scottw-2026-12-19",
+      "name": "bar gobo: scottw._ back playing records",
+      "date": "2026-12-19",
+      "time": "8:00 PM - late",
+      "venue": "bar gobo, 237 Union St",
+      "city": "Vancouver",
+      "description": "scottw._ story reshared by gobo: I am back playing records @bar.gobo Sat 12/19, 8-L8, visits are welcome. Happy Hour 10-close. Reads like a returning resident. Stacks between Fortune (19-23) and Techno Bunker midnight on an already-dense Saturday.",
+      "priority": "standard",
+      "price": "no cover (gobo pattern)",
+      "tags": [
+        "vinyl",
+        "listening-bar",
+        "no-cover"
+      ],
+      "source_account": "bar.gobo",
+      "found_at": "2026-12-17T08:42:50.591242+00:00"
+    },
+    {
+      "id": "amber-nye-dinner-party-2026-12-31",
+      "name": "Amber NYE: early dinner free, party from 9pm ($50)",
+      "date": "2026-12-31",
+      "time": "dinner until 7pm last seating; party 9pm-late",
+      "venue": "Amber, 99 Powell St, Gastown",
+      "city": "Vancouver",
+      "description": "Amber grid post: free entry for early dinner (last seating 7pm), house cleared 9pm for the NYE party - staying past 9 or arriving after is $50/head. Family-style menu + off-menu surprises, heavy stash of bubbles and caviar. Booking via link in bio (dinner books live since Dec 3) or late-night ticket. Joins the NYE fork: Pacific Rhythm (8 left as of run443), Lobe Lucky Star, P9 No Point, Vantek, Gorgomish, Midnight Project. The free-dinner-then-leave-before-9 move stacks in front of any of them.",
+      "priority": "standard",
+      "price": "dinner free / $50 after 9pm",
+      "tags": [
+        "nye",
+        "dinner",
+        "gastown",
+        "vinyl-adjacent"
+      ],
+      "post_url": "https://www.instagram.com/p/DhCdT4CJQ9K/",
+      "source_account": "amber99powell",
+      "found_at": "2026-12-17T08:42:50.591244+00:00"
+    },
+    {
+      "id": "somewhere-collective-v1-2027-01-23",
+      "name": "Somewhere Collective V1",
+      "date": "2027-01-23",
+      "time": "4:00pm-8:00pm",
+      "venue": "TBD (revealed later)",
+      "city": "Vancouver",
+      "description": "First edition of a new arts-community collective (2.4K followers, single-post account): creatives meetup/community-building event, for creatives by creatives. Venue listed TBD on Eventbrite. Verified Vancouver via JSON-LD (tz America/Vancouver, desc names Vancouver). Calendar clear Jan 23.",
+      "priority": "standard",
+      "price": "$17.53-$23.94 CAD",
+      "tags": [
+        "community",
+        "arts",
+        "creatives",
+        "first-edition"
+      ],
+      "post_url": "https://www.instagram.com/p/DhB0HBGRlbf/",
+      "ticket_url": "https://www.eventbrite.ca/e/somewhere-collective-v1-tickets-2006117087211",
+      "source_account": "somewherecollectivee",
+      "found_at": "2026-12-17T12:42:05.030247+00:00"
     }
   ],
-  "last_updated": "2026-12-16T20:42:43.166564+00:00"
+  "last_updated": "2026-12-17T12:42:05.030504+00:00"
 }
