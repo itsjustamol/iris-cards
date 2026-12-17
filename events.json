@@ -6716,7 +6716,7 @@
       "time": "evening, time TBC - check @inner_tapes / @ble___ach stories day-of",
       "venue": "BLEACH, 611 Gore Ave, Chinatown",
       "city": "Vancouver",
-      "description": "Casual listening-room hang: Los Gueros tortillas / tacos by @tacophonica, @electrocabbage_dj spinning, inner_tapes crew. BLEACH = the RENAMED bleachstudios.xyz (dead-listed since Aug) - now @ble___ach, a hi-fi listening room at 611 Gore Ave (\"Form, food, space, and memory\"), amol already follows it. Exactly the had-to-know-someone column: announced only via inner_tapes story, nothing on any grid. Wed Dec 16 - his evening is clear (work ends 4:30pm; Mobb Deep at the Pearl same night is the alternative). || [run445 Dec 16 00:45 PST] TODAY. Still NO time posted - zero stories from inner_tapes AND ble___ach through Tue midnight. Day-of story check continues (next runs). Same-night Pearl alternative detail (post Dg8HPxWmAdI): Mobb Deep = Havoc + Big Noyd + DJ Les, w/ Junk/Flipout/Rhek, doors 7pm. Third option: Amber Bottles & B-Sides 7:30-11 w/ jcamp4242 (story card re-confirmed).",
+      "description": "[run448 Dec 16 12:45 PST] STILL no time posted at 12:45 day-of - inner_tapes' only new story was an After Sessions afterhours reshare (tracked separately), ble___ach tray silent. If no card by the 16:37 run, treat the taco night as unconfirmed for tonight. || Casual listening-room hang: Los Gueros tortillas / tacos by @tacophonica, @electrocabbage_dj spinning, inner_tapes crew. BLEACH = the RENAMED bleachstudios.xyz (dead-listed since Aug) - now @ble___ach, a hi-fi listening room at 611 Gore Ave (\"Form, food, space, and memory\"), amol already follows it. Exactly the had-to-know-someone column: announced only via inner_tapes story, nothing on any grid. Wed Dec 16 - his evening is clear (work ends 4:30pm; Mobb Deep at the Pearl same night is the alternative). || [run445 Dec 16 00:45 PST] TODAY. Still NO time posted - zero stories from inner_tapes AND ble___ach through Tue midnight. Day-of story check continues (next runs). Same-night Pearl alternative detail (post Dg8HPxWmAdI): Mobb Deep = Havoc + Big Noyd + DJ Les, w/ Junk/Flipout/Rhek, doors 7pm. Third option: Amber Bottles & B-Sides 7:30-11 w/ jcamp4242 (story card re-confirmed).",
       "priority": "watch",
       "price": "TBC (likely cheap/free entry, pay for tacos)",
       "tags": [
@@ -6898,7 +6898,45 @@
       "ticket_url": "https://ra.co/events/2607355",
       "source_account": "platform9.yvr",
       "found_at": "2026-12-16T12:45:02.703339+00:00"
+    },
+    {
+      "id": "after-sessions-trevethan-edu-isla-2026-12-17",
+      "name": "AFTER SESSIONS: Trevethan b2b Edu Isla (all night long)",
+      "date": "2026-12-17",
+      "time": "2:00 AM - late (Wed night into Thu morning)",
+      "venue": "Secret location",
+      "city": "Vancouver",
+      "description": "[run448 Dec 16 12:40 PST] Secret-location afterhours by @sessionsyvr: Trevethan b2b Edu Isla ALL NIGHT LONG, Thu 17.12.26 from 2AM. Card surfaced as an inner_tapes story reshare (no link sticker, no grid post) - pure had-to-know-someone register. Edu Isla also plays Feliz Navidad Sat Dec 19 at Luna Sound Studio, so this is the inner_tapes/Luna orbit. No ticket link on the card; DM @sessionsyvr for location. Stacks after any Wed-night option (BLEACH tacos / Amber Bottles & B-Sides 7:30-11 / Mobb Deep doors 7) - but note Thu has 10:30am meetings.",
+      "priority": "watch",
+      "price": "TBC (DM for details)",
+      "tags": [
+        "afterhours",
+        "secret-location",
+        "small-cap",
+        "b2b"
+      ],
+      "source_account": "inner_tapes story reshare of @sessionsyvr",
+      "found_at": "2026-12-16T20:42:43.166151+00:00"
+    },
+    {
+      "id": "bar-gobo-dandelion-brooks-2026-12-18",
+      "name": "bar gobo: Dandelion Records + Brooks selector night",
+      "date": "2026-12-18",
+      "time": "6:00 PM - 11:00 PM ish",
+      "venue": "bar gobo, 237 Union St",
+      "city": "Vancouver",
+      "description": "[run448 Dec 16 12:40 PST] Dandelion Records story: \"This Friday @bar.gobo I am joined by Brooks @cinematographer37, 6-11 ish, Reservations Highly Recommended!\" Crate shot shows Suicide (Vega/Rev), dip in the pool, Dark Psychosis, Saint Etienne Fox Base Alpha, Dennis Bovell Audio Active - eclectic/leftfield vinyl night. Classic gobo pattern: story-only, nothing on any grid, no cover expected, tiny room, book at bargobo.com. CLASH: Seinfeld marathon 16:15 is accepted on his calendar for Fri Dec 18; gobo 6-11 overlaps it, and the Dec 18 fork is already dense (MLS TBD, LAUNCHPAD, Sub Zero Dane/ESB, RIDDIM at RELIK, Slice market, Amber Mamalia 6-9:30 + Relly Rels 9:30-1).",
+      "priority": "standard",
+      "price": "no cover expected, reservation via bargobo.com",
+      "tags": [
+        "vinyl",
+        "listening-room",
+        "record-store",
+        "small-cap"
+      ],
+      "source_account": "dandelionrecords story",
+      "found_at": "2026-12-16T20:42:43.166556+00:00"
     }
   ],
-  "last_updated": "2026-12-16T12:45:02.703343+00:00"
+  "last_updated": "2026-12-16T20:42:43.166564+00:00"
 }
