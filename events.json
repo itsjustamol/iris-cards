@@ -4863,25 +4863,6 @@
    "found_at": "2026-12-02T00:46:15.864482+00:00"
   },
   {
-   "id": "voulez-vous-nye-biltmore-2026-12-31",
-   "name": "Voulez-Vous 2027: NYE Disco and 80s Dance Party",
-   "date": "2026-12-31",
-   "time": "20:30-late",
-   "venue": "Biltmore Cabaret",
-   "city": "Vancouver",
-   "description": "Supertaste Vancouver disco/80s theme party, third NYE lane beside Pacific Rhythm and VANTEK Countdown. Price not exposed (admitone SPA).",
-   "priority": "standard",
-   "price": "TBD",
-   "tags": [
-    "nye",
-    "disco",
-    "80s"
-   ],
-   "ticket_url": "https://admitone.com/events/vancouver/community/club_night/voulez-vous-2027-december-31st-nye-disco-and-80s-dance-party/MEX8F0",
-   "source_account": "biltmorecabaret",
-   "found_at": "2026-12-02T00:46:15.864489+00:00"
-  },
-  {
    "id": "pacific-spirit-bar-gobo-2026-12-03",
    "name": "Pacific Spirit at bar gobo (pacific rhythm night)",
    "date": "2026-12-03",
@@ -5500,7 +5481,7 @@
    "time": "8pm poster / 9pm gigpit (sources disagree), open decks after 2am",
    "venue": "RELIK, 5 W Hastings St (Pigeon Park corner)",
    "city": "Vancouver",
-   "description": "[run442 Dec 15 13:05 PST] Tier 2 ($28.75) CLOSED at 11am today; current price is tier 3 $33.59 - quote that, not $28.75. Deadline urgency over, event still on Sat. || DEADLINE: tier 2 (~$29) opens Sun Dec 13 11:00am, ends Tue Dec 15 11:00am, then $33.59. LINEUP NOW CONFIRMED: Fantom Freq b2b Rhiannon Roze (LA), Jennay Badger (Victoria), Orchiid, Kyross, + mix-comp winner pre-show opener battle (judged by venue owners) + OPEN DECKS after 2am w/ sign-up sheet. Bass house/garage/bassline/breaks/dubstep/techno. Secret warehouse near Pigeon Park (= RELIK), address sent day-of to ticket holders, 19+ w/ 2 ID. Note: poster says 8pm, gigpit says 9pm. [RE-VERIFIED Dec 14 04:45 PST on gigpit: GA Tier 2 $28.75 (+$1.25 fee) STILL LIVE, tier 1 sales ended, tier 3 $33.59 'Sales start Tuesday Dec 15 11:00am' \u2014 confirming tier 2 closes Tue 11am. ~30h left at the cheap price.] | [run436] vanopendecks reshare: DJ COMP TONIGHT (Mon Dec 14) for an opening slot this weekend \u2014 DM @relik.events for details. Open-decks column: if amol wants a slot, tonight is the entry.",
+   "description": "[run456 merge] LINEUP (from the run454 card): Fantom Freq b2b Rhiannon Roze (LA), Jennay Badger (Victoria), Orchiid, Kyross + mix comp winner. Bass house/garage/bassline/breaks/dubstep. || [run442 Dec 15 13:05 PST] Tier 2 ($28.75) CLOSED at 11am today; current price is tier 3 $33.59 - quote that, not $28.75. Deadline urgency over, event still on Sat. || DEADLINE: tier 2 (~$29) opens Sun Dec 13 11:00am, ends Tue Dec 15 11:00am, then $33.59. LINEUP NOW CONFIRMED: Fantom Freq b2b Rhiannon Roze (LA), Jennay Badger (Victoria), Orchiid, Kyross, + mix-comp winner pre-show opener battle (judged by venue owners) + OPEN DECKS after 2am w/ sign-up sheet. Bass house/garage/bassline/breaks/dubstep/techno. Secret warehouse near Pigeon Park (= RELIK), address sent day-of to ticket holders, 19+ w/ 2 ID. Note: poster says 8pm, gigpit says 9pm. [RE-VERIFIED Dec 14 04:45 PST on gigpit: GA Tier 2 $28.75 (+$1.25 fee) STILL LIVE, tier 1 sales ended, tier 3 $33.59 'Sales start Tuesday Dec 15 11:00am' \u2014 confirming tier 2 closes Tue 11am. ~30h left at the cheap price.] | [run436] vanopendecks reshare: DJ COMP TONIGHT (Mon Dec 14) for an opening slot this weekend \u2014 DM @relik.events for details. Open-decks column: if amol wants a slot, tonight is the entry.",
    "priority": "watch",
    "price": "$33.59 (tier 3; tier 2 $28.75 closed Tue 11am)",
    "tags": [
@@ -6273,24 +6254,6 @@
    "found_at": "2026-12-12T17:03:28.409348+00:00"
   },
   {
-   "id": "19hz-behradtehraniallni-2026-12-19",
-   "name": "Behrad Tehrani: All Night Long",
-   "date": "2026-12-19",
-   "time": "10pm-4am",
-   "venue": "Platform9",
-   "city": "Vancouver",
-   "description": "Behrad Tehrani: All Night Long @ Platform9 (Vancouver, BC) techno",
-   "priority": "standard",
-   "price": "",
-   "tags": [
-    "techno",
-    "music",
-    "vancouver"
-   ],
-   "source": "19hz",
-   "found_at": "2026-12-12T17:03:28.409348+00:00"
-  },
-  {
    "id": "19hz-contactmusicfestiv-2026-12-26",
    "name": "Contact Music Festival: Chris Avantgarde, Chyl, Cloonee, Eric Prydz, Gryffin, Kaleena Zanders, Karsten Sollors, Matroda, Palmer, Slander, Spencer Brown, Yurie",
    "date": "2026-12-26",
@@ -6413,9 +6376,9 @@
    "name": "Feliz Navidad by Inner Tapes",
    "date": "2026-12-19",
    "time": "10:00 PM - late (Sat into Sun)",
-   "venue": "Luna Sound Studio",
+   "venue": "Luna Sound Studio, 150 W Hastings",
    "city": "Vancouver",
-   "description": "[run443 Dec 15 16:50 PST] Full hand-drawn lineup card re-posted with RA sticker: Curly Frais / Edu Isla & Skinny Dude / Charlie & Esau, Dec 19, Luna Sound Studio. RA price now blocked 12th consecutive (Cloudflare blocks even the real Chrome session - IP-level; stop re-trying ra.co this way, quote 'tickets on RA, price unknown'). || [run442 Dec 15 13:05 PST] First-party posada card re-posted to inner_tapes stories today: \"Posada This Saturday 19th! Special b2b with Skinny Dude\", venue sticker @lunasoundstudios, \"Tickets on RA\" burned in. Lineup/venue confirmed; RA price STILL blocked (11th consecutive, 765-byte shell). || Inner Tapes (tape label/collective) Christmas party at Luna Sound Studio. Lineup: Curly Frais, Edu Isla & Skinny Dude, Charlie & Esau. TIME RESOLVED run431 (Dec 13 eve) via oazis.app aggregator of the RA listing: starts 10 PM Sat Dec 19, runs into Sun. Tickets on RA ra.co/events/2606436 \u2014 RA Cloudflare-blocked 3 consecutive reads (browser + curl), PRICE still unresolved, do not invent. Same night as Merry Litmas @ RELIK and Tunnel Rave; stacks after held Bon Iver Pitchblack 5pm @ Lobe. Dec 19 is a 3-way evening fork; 10pm start means it overlaps Litmas 9pm rather than preceding it.",
+   "description": "[run459 Dec 18 08:50 PST] RA id CONFIRMED 2606436 (inner_tapes story link sticker); venue address 150 W Hastings via oazis mirror. Lineup re-confirmed off ch_arliemusic chart-reshare card: Curly Frais / Edu Isla & Skinny Dude / Charlie (MX) & Esau. Price STILL unread (RA CF-blocked, oazis no price) - quote \"tickets on RA\". || [run443 Dec 15 16:50 PST] Full hand-drawn lineup card re-posted with RA sticker: Curly Frais / Edu Isla & Skinny Dude / Charlie & Esau, Dec 19, Luna Sound Studio. RA price now blocked 12th consecutive (Cloudflare blocks even the real Chrome session - IP-level; stop re-trying ra.co this way, quote 'tickets on RA, price unknown'). || [run442 Dec 15 13:05 PST] First-party posada card re-posted to inner_tapes stories today: \"Posada This Saturday 19th! Special b2b with Skinny Dude\", venue sticker @lunasoundstudios, \"Tickets on RA\" burned in. Lineup/venue confirmed; RA price STILL blocked (11th consecutive, 765-byte shell). || Inner Tapes (tape label/collective) Christmas party at Luna Sound Studio. Lineup: Curly Frais, Edu Isla & Skinny Dude, Charlie & Esau. TIME RESOLVED run431 (Dec 13 eve) via oazis.app aggregator of the RA listing: starts 10 PM Sat Dec 19, runs into Sun. Tickets on RA ra.co/events/2606436 \u2014 RA Cloudflare-blocked 3 consecutive reads (browser + curl), PRICE still unresolved, do not invent. Same night as Merry Litmas @ RELIK and Tunnel Rave; stacks after held Bon Iver Pitchblack 5pm @ Lobe. Dec 19 is a 3-way evening fork; 10pm start means it ",
    "priority": "watch",
    "price": "TBC",
    "tags": [
@@ -6426,7 +6389,8 @@
    ],
    "post_url": "https://ra.co/events/2606436",
    "source_account": "casa_encasa_it + inner_tapes stories",
-   "found_at": "2026-12-13T20:43:56.272000+00:00"
+   "found_at": "2026-12-13T20:43:56.272000+00:00",
+   "ticket_url": "https://ra.co/events/2606436"
   },
   {
    "id": "jay-tripwire-xmas-eve-soma-2026-12-24",
@@ -6575,7 +6539,7 @@
    "time": "night (set times TBA), afters at Soma Music Hub",
    "venue": "Platform 9, 390 Industrial Ave",
    "city": "Vancouver",
-   "description": "Three collectives, one night: house music, rolling grooves \u2014 LEON V, MARCS b2b SOOPIE, KARDANO. Afterparty continues at @somamusichub into the early hours. LIMITED FREE RSVP. RSVP channel: bio link ra.co/events/2607722 (UNVERIFIED \u2014 RA Cloudflare-blocked 8 consecutive runs; bio also reads 2027 - LOADING so confirm the RA id is this event before quoting). Joins the crowded Dec 19 fork: Bon Iver 5pm held, Merry Litmas 8/9pm, Feliz Navidad 10pm, Tunnel Rave midnight \u2014 this one is FREE and stackable with Litmas early. Posted Dec 14 11:30am, found same day.",
+   "description": "Three collectives, one night: house music, rolling grooves \u2014 LEON V, MARCS b2b SOOPIE, KARDANO. Afterparty continues at @somamusichub into the early hours. LIMITED FREE RSVP. RSVP channel: bio link ra.co/events/2607722 (UNVERIFIED \u2014 RA Cloudflare-blocked 8 consecutive runs; bio also reads 2027 - LOADING so confirm the RA id is this event before quoting). Joins the crowded Dec 19 fork: Bon Iver 5pm held, Merry Litmas 8/9pm, Feliz Navidad 10pm, Tunnel Rave midnight \u2014 this one is FREE and stackable with Litmas early. Posted Dec 14 11:30am, found same day. || [folded from dupe run459] FREE with RSVP on RA 2607722 via linktr.ee/platform9.yvr; surfaced only as somamusichub story reshare, platform9 own channels silent; Saturday already stacked (Bon Iver 17:00 Lobe etc).",
    "priority": "watch",
    "price": "FREE (limited RSVP)",
    "tags": [
@@ -6616,12 +6580,12 @@
    "id": "perreodise-dec18-2026-12-18",
    "name": "PERREODISE \u2014 hyperperreo/latin rave (DJ Sabi, Chaac-al b2b 5000 BPM, Sayo, Dali b2b BVDAB, Ethnicdad, El Angel Exterminador)",
    "date": "2026-12-18",
-   "time": "10pm-late",
-   "venue": "\"up the stairs\" \u2014 venue unconfirmed, likely The Closet (diy_rave orbit)",
+   "time": "10:00 PM - 4:30 AM",
+   "venue": "Secret location \"up the stairs\" (emailed to ticket holders; Closet guess unconfirmed)",
    "city": "Vancouver",
-   "description": "[run438 Dec 14 20:50 PST] TICKET CHANNEL RESOLVED: vanravecommunity story \"GET YOUR TICKET NOW\" link sticker -> ra.co/events/2597430. Price unread (RA Cloudflare-blocked 9th consecutive). Venue still \"up the stairs\" (The Closet inferred, unconfirmed). || Hyperperreo / latin rave / baile funk / dembow community party. Visuals by Clara, gogos Dali/Rafa Lunar/Attomic. Honest register note: perreo/baile funk, not his melodic-organic column, but it is the intimate underground community register and Ethnicdad + El Angel Exterminador are known diy_rave/Sub Zero orbit names. No ticket link found yet \u2014 story poster only (vanravecommunity reshare). Dec 18 is fork night: MLS Cup 7pm + Behrad $11 + Sub Zero + GLO/Launchpad + RIDDIM.",
+   "description": "RA PICK. Miami's HYPERPERREO series (DJ Sabi) Vancouver debut, via vanravecommunity. Neoperreo/baile funk/dembow/latin rave register (not the melodic column, labeled honestly). DJ Sabi, Chaac-al b2b 5000 BPM, Sayo, Dali b2b BVDAB, Ethnicdad, El Angel Exterminador. Pre-party: DJ Sabi live on bsidedotradio Twitch 5-6pm PT. Stacks after 4:15pm Seinfeld social.",
    "priority": "standard",
-   "price": "on RA (price unread \u2014 RA blocked)",
+   "price": "$15-40, 19+",
    "source_account": "vanravecommunity",
    "tags": [
     "latin-rave",
@@ -6843,25 +6807,6 @@
    "found_at": "2026-12-16T04:43:05.099393+00:00"
   },
   {
-   "id": "soma-oddity-dg-platform9-2026-12-19",
-   "name": "SOM> x ODDITY x DISTRICT GROOVE - FREE w/ RSVP @ Platform 9",
-   "date": "2026-12-19",
-   "time": "TBC (evening)",
-   "venue": "Platform 9, 390 Industrial Ave",
-   "city": "Vancouver",
-   "description": "Soma Music Hub x Oddity Project x District Groove. Lineup: Leon V, Marcs b2b Soopie, Kardano. FREE with RSVP on RA (event 2607722, linked from linktr.ee/platform9.yvr - RA unreadable from this IP, RSVP via RA app). Surfaced only as a somamusichub story reshare; platform9 own channels silent. Saturday is already stacked (pottery am, Bon Iver 17:00, Fortune 19-23, Techno Bunker midnight urgent) - this is the free alternative if Techno Bunker final release sells out.",
-   "priority": "watch",
-   "price": "free w/ RSVP",
-   "tags": [
-    "electronic",
-    "warehouse",
-    "free"
-   ],
-   "ticket_url": "https://ra.co/events/2607722",
-   "source_account": "somamusichub",
-   "found_at": "2026-12-16T12:45:02.703053+00:00"
-  },
-  {
    "id": "nest-3-boxing-day-platform9-2026-12-26",
    "name": "Nest 3: Kozue, Mikubat, Educacion Fisica - Boxing Day lounge",
    "date": "2026-12-26",
@@ -6902,11 +6847,11 @@
   {
    "id": "after-sessions-trevethan-edu-isla-2026-12-17",
    "name": "AFTER SESSIONS: Trevethan b2b Edu Isla (all night long)",
-   "date": "2026-12-17",
-   "time": "2:00 AM - late (Wed night into Thu morning)",
+   "date": "2026-12-18",
+   "time": "doors 12:00 AM Thu night, b2b 2:00 AM - late (Fri morning Dec 18)",
    "venue": "Secret location",
    "city": "Vancouver",
-   "description": "[run448 Dec 16 12:40 PST] Secret-location afterhours by @sessionsyvr: Trevethan b2b Edu Isla ALL NIGHT LONG, Thu 17.12.26 from 2AM. Card surfaced as an inner_tapes story reshare (no link sticker, no grid post) - pure had-to-know-someone register. Edu Isla also plays Feliz Navidad Sat Dec 19 at Luna Sound Studio, so this is the inner_tapes/Luna orbit. No ticket link on the card; DM @sessionsyvr for location. Stacks after any Wed-night option (BLEACH tacos / Amber Bottles & B-Sides 7:30-11 / Mobb Deep doors 7) - but note Thu has 10:30am meetings.",
+   "description": "[run456 Dec 17 20:50 PST] DATE REFERENT RESOLVED: @sessionsyvr reposted the card Thu 20:09 with a \"DOORS OPEN 12:00\" sticker - forward-looking, so the party is THU NIGHT Dec 17 into FRI MORNING Dec 18 (doors midnight, Trevethan b2b Edu Isla 2am-late), not Wed-night-into-Thu as first read. Secret location, DM @sessionsyvr. || PREVIOUS: [run448 Dec 16 12:40 PST] Secret-location afterhours by @sessionsyvr: Trevethan b2b Edu Isla ALL NIGHT LONG, Thu 17.12.26 from 2AM. Card surfaced as an inner_tapes story reshare (no link sticker, no grid post) - pure had-to-know-someone register. Edu Isla also plays Feliz Navidad Sat Dec 19 at Luna Sound Studio, so this is the inner_tapes/Luna orbit. No ticket link on the card; DM @sessionsyvr for location. Stacks after any Wed-night option (BLEACH tacos / Amber Bottles & B-Sides 7:30-11 / Mobb Deep doors 7) - but note Thu has 10:30am meetings.",
    "priority": "watch",
    "price": "TBC (DM for details)",
    "tags": [
@@ -6920,13 +6865,13 @@
   },
   {
    "id": "bar-gobo-dandelion-brooks-2026-12-18",
-   "name": "bar gobo: Dandelion Records + Brooks selector night",
+   "name": "CANCELLED: bar gobo Dandelion/Brooks selector night",
    "date": "2026-12-18",
    "time": "6:00 PM - 11:00 PM ish",
    "venue": "bar gobo, 237 Union St",
    "city": "Vancouver",
-   "description": "[run448 Dec 16 12:40 PST] Dandelion Records story: \"This Friday @bar.gobo I am joined by Brooks @cinematographer37, 6-11 ish, Reservations Highly Recommended!\" Crate shot shows Suicide (Vega/Rev), dip in the pool, Dark Psychosis, Saint Etienne Fox Base Alpha, Dennis Bovell Audio Active - eclectic/leftfield vinyl night. Classic gobo pattern: story-only, nothing on any grid, no cover expected, tiny room, book at bargobo.com. CLASH: Seinfeld marathon 16:15 is accepted on his calendar for Fri Dec 18; gobo 6-11 overlaps it, and the Dec 18 fork is already dense (MLS TBD, LAUNCHPAD, Sub Zero Dane/ESB, RIDDIM at RELIK, Slice market, Amber Mamalia 6-9:30 + Relly Rels 9:30-1).",
-   "priority": "standard",
+   "description": "[run456 Dec 17 20:50 PST] CANCELLED BY THE SELECTOR: dandelionrecords story (Dec 17 16:57, same crate shot) now reads \"Won't be @bar.gobo this Friday! I'll be back in January.\" First-party retraction of the Dec 16 \"This Friday\" card - newest wins. Whether gobo books a replacement selector is unknown; gobo announces same-day via stories, so Friday's story sweep is the only way to know. Dandelion-at-gobo resumes January. || PREVIOUS: [run448 Dec 16 12:40 PST] Dandelion Records story: \"This Friday @bar.gobo I am joined by Brooks @cinematographer37, 6-11 ish, Reservations Highly Recommended!\" Crate shot shows Suicide (Vega/Rev), dip in the pool, Dark Psychosis, Saint Etienne Fox Base Alpha, Dennis Bovell Audio Active - eclectic/leftfield vinyl night. Classic gobo pattern: story-only, nothing on any grid, no cover expected, tiny room, book at bargobo.com. CLASH: Seinfeld marathon 16:15 is accepted on his calendar for Fri Dec 18; gobo 6-11 overlaps it, and the Dec 18 fork is already dense (MLS TBD, LAUNCHPAD, Sub Zero Dane/ESB, RIDDIM at RELIK, Slice market, Amber Mamalia 6-9:30 + Relly Rels 9:30-1).",
+   "priority": "watch",
    "price": "no cover expected, reservation via bargobo.com",
    "tags": [
     "vinyl",
@@ -7084,83 +7029,6 @@
    "ticket_url": "https://www.eventbrite.ca/e/somewhere-collective-v1-tickets-2006117087211",
    "source_account": "somewherecollectivee",
    "found_at": "2026-12-17T12:42:05.030247+00:00"
-  },
-  {
-   "id": "riddim-riddim-riddim-relik-2026-12-18",
-   "name": "RIDDIM RIDDIM RIDDIM - RELIK x RIDDIM YVR",
-   "date": "2026-12-18",
-   "time": "doors 10pm, 19+",
-   "venue": "RELIK (Pigeon Park), 399 Carrall St",
-   "city": "Vancouver",
-   "description": "8 riddim/bass acts one room: Changarang, ISA, Jared Murphy, Kataclysmik, Lowfi, Oroka, Splitz, Xalamander. From CA$12.18, eventbrite banner reads sales end soon (likely ends at showtime). Address+entry emailed day-of. Evening clear after Seinfeld 16:15.",
-   "priority": "watch",
-   "price": "from CA$12.18",
-   "tags": [
-    "bass",
-    "dubstep",
-    "relik",
-    "gastown"
-   ],
-   "ticket_url": "https://www.eventbrite.com/e/riddim-riddim-riddim-tickets-2006348740091",
-   "source_account": "relik.events",
-   "found_at": "2026-12-17T20:51:28.934791+00:00"
-  },
-  {
-   "id": "behrad-tehrani-all-night-long-p9-2026-12-18",
-   "name": "Behrad Tehrani ALL NIGHT LONG - Ride The Rave",
-   "date": "2026-12-18",
-   "time": "10pm-late",
-   "venue": "Platform9, 390 Industrial Ave",
-   "city": "Vancouver",
-   "description": "One DJ all night on the Funktion-One at Platform9 (high-signal venue). RA 2589581 (RA blocked this run, price unresolved). Same night as RIDDIM at RELIK + Bleach yuya61hz - pick one.",
-   "priority": "standard",
-   "price": "TBD (RA)",
-   "tags": [
-    "all-night-long",
-    "platform9",
-    "house",
-    "techno"
-   ],
-   "ticket_url": "https://ra.co/events/2589581",
-   "source_account": "ride.therave",
-   "found_at": "2026-12-17T20:51:28.935196+00:00"
-  },
-  {
-   "id": "relik-merry-litmas-undrgrnd-rebirth-2026-12-19",
-   "name": "MERRY LITMAS - UNDRGRND REBIRTH x RELIK",
-   "date": "2026-12-19",
-   "time": "8pm-late, 19+",
-   "venue": "RELIK (Pigeon Park), 399 Carrall St",
-   "city": "Vancouver",
-   "description": "Closes the dateless undrgrnd_rebirth watch. Fantom Freq b2b Rhiannon Roze (LA), Jennay Badger (Victoria), Orchiid, Kyross + mix comp winner. Bass house/garage/bassline/breaks/dubstep. Tickets required (link TBD - DM @relik.events). OPEN DECKS AFTER 2AM. Note Sat eve already has Fortune 7pm on calendar - stackable after.",
-   "priority": "standard",
-   "price": "TBD",
-   "tags": [
-    "bass",
-    "garage",
-    "open-decks",
-    "relik"
-   ],
-   "source_account": "relik.events",
-   "found_at": "2026-12-17T20:51:28.935204+00:00"
-  },
-  {
-   "id": "gorg-o-mish-claire-afterhours-2026-12-19",
-   "name": "Gorg-O-Mish afterhours: Claire w/ Abasi + Glyn",
-   "date": "2026-12-19",
-   "time": "2am-8am (Fri night into Sat morning)",
-   "venue": "Gorg-O-Mish, Smithe St",
-   "city": "Vancouver",
-   "description": "Afterhours stack option after the Fri Dec 18 fork (Behrad P9 / RIDDIM RELIK end late - Gorg runs 2-8am).",
-   "priority": "standard",
-   "price": "admitone",
-   "tags": [
-    "afterhours",
-    "house"
-   ],
-   "ticket_url": "https://admitone.com/events/vancouver/community/music/gorg-o-mish-presents-claire-w-abasi-glyn-dec-19-2am-8am/RLJI1U",
-   "source_account": "gorgomish",
-   "found_at": "2026-12-17T20:51:28.935209+00:00"
   },
   {
    "id": "gorg-o-mish-nye-2026-12-31",
@@ -7332,26 +7200,6 @@
    "found_at": "2026-12-18T00:51:53.999263+00:00"
   },
   {
-   "id": "vantek-tunnel-rave-winter-2026-12-19",
-   "name": "VANTEK x FOG x Friction: TUNNEL RAVE WINTER",
-   "date": "2026-12-19",
-   "time": "11:59pm-6am",
-   "venue": "TBA, Vancouver",
-   "city": "Vancouver",
-   "description": "B2B sets all night: C-Star, HEU, DK PAU, POPU, kish, MiiiW, LLUGCHA. Tunnel rave, secret location. Sat Dec 19 late-night option: stacks after Lynnic Fortune 7pm + Litmas 8pm; vs Techno Bunker final release + Inner Tapes Navidad.",
-   "priority": "standard",
-   "price": "from $22 CAD",
-   "tags": [
-    "vantek",
-    "techno",
-    "warehouse",
-    "secret-location"
-   ],
-   "ticket_url": "https://ra.co/events/2601016",
-   "source_account": "vantekgroup",
-   "found_at": "2026-12-18T00:51:53.999266+00:00"
-  },
-  {
    "id": "vantek-temudo-warehouse-2027-01-09",
    "name": "VANTEK: Temudo",
    "date": "2027-01-09",
@@ -7371,26 +7219,6 @@
    "found_at": "2026-12-18T00:51:53.999269+00:00"
   },
   {
-   "id": "inner-tapes-feliz-navidad-2026-12-19",
-   "name": "FELIZ NAVIDAD by Inner Tapes",
-   "date": "2026-12-19",
-   "time": "evening (see RA)",
-   "venue": "Luna Sound Studio",
-   "city": "Vancouver",
-   "description": "Inner Tapes holiday party at a sound studio: Curly Frais, Edu Isla & Skinny Dude, Charlie & Esau. Intimate studio register, latin/house orbit (casa_encasa). Tickets on RA 2606436 (RA blocked to our IP, time unread - check poster/RA before going). Sat Dec 19 fork.",
-   "priority": "watch",
-   "price": "TBD",
-   "tags": [
-    "inner-tapes",
-    "intimate",
-    "studio",
-    "house"
-   ],
-   "ticket_url": "https://ra.co/events/2606436",
-   "source_account": "inner_tapes",
-   "found_at": "2026-12-18T00:51:53.999277+00:00"
-  },
-  {
    "id": "voulez-vous-biltmore-nye-2026-12-31",
    "name": "VOULEZ-VOUS 2027 - NYE Disco & 80s Party",
    "date": "2026-12-31",
@@ -7408,7 +7236,46 @@
    "ticket_url": "https://admitone.com/events/vancouver/community/club_night/voulez-vous-2027-december-31st-nye-disco-and-80s-dance-party/MEX8F0",
    "source_account": "biltmorecabaret",
    "found_at": "2026-12-18T00:51:53.999280+00:00"
+  },
+  {
+   "id": "fingerprint-gallery-rmas-tagging-opening-2027-01-08",
+   "name": "RMAS: Vancouver Tagging Sessions \u2014 opening night",
+   "date": "2027-01-08",
+   "time": "6:00 PM - 9:00 PM",
+   "venue": "Fingerprint Gallery, 663A Market Hill (False Creek South)",
+   "city": "Vancouver",
+   "description": "[run456 Dec 17 20:50 PST] Graffiti/tagging art show by @rrremio opening Friday Jan 8 (weekday verified). Hand-styles/tagging culture show at a small gallery. Surfaced as a @pacificspirit story reshare of @fingerprint_gallery \u2014 Pacific Rhythm orbit endorsing it, which is the taste signal. No price printed on the card (gallery openings here are typically free, unconfirmed). Jan 8 calendar clear (gcal read, non-empty denominator).",
+   "priority": "standard",
+   "price": "not printed on card",
+   "tags": [
+    "gallery-opening",
+    "art",
+    "graffiti",
+    "vancouver"
+   ],
+   "source_account": "pacificspirit story reshare of @fingerprint_gallery",
+   "found_at": "2026-12-18T04:44:09.658826+00:00"
+  },
+  {
+   "id": "fog-friction-vinicius-honorio-vantek-2027-01-23",
+   "name": "FOG X Friction: Vinicius Honorio at Vantek Warehouse",
+   "date": "2027-01-23",
+   "time": "11:00 PM - 6:00 AM",
+   "venue": "Vantek Warehouse, 1201 Franklin St",
+   "city": "Vancouver",
+   "description": "[run456 Dec 17 20:50 PST] FOG X Friction booking: Vinicius Honorio (Brazilian-born, London-based \u2014 Blueprint/Token/MORD/Figure catalogue, same label orbit as the Temudo Jan 9 booking) + MiiiW + POPU. Stripped-back/raw techno, warehouse. RA 2605426 (RA Cloudflare-blocked to us; date/time/venue read via WebSearch + oazis mirror). Price unread \u2014 tickets on RA, do not invent. Same Sat as Somewhere Collective V1 (4-8pm) \u2014 stackable, no overlap. Closes run455 open item.",
+   "priority": "standard",
+   "price": "unread (RA blocked)",
+   "tags": [
+    "techno",
+    "warehouse",
+    "vantek",
+    "vancouver"
+   ],
+   "ticket_url": "https://ra.co/events/2605426",
+   "source_account": "vantekgroup orbit (web-resolved)",
+   "found_at": "2026-12-18T04:44:35.571570+00:00"
   }
  ],
- "last_updated": "2026-12-18T00:51:53.999283+00:00"
+ "last_updated": "2026-12-18T04:44:35.571820+00:00"
 }
