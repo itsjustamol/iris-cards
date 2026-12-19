@@ -4250,9 +4250,9 @@
       "name": "Midnight Cocktail NYE - Dane b2b DJ D.Dee",
       "date": "2026-12-31",
       "time": "22:00-03:00",
-      "venue": "secret Main St location (emailed to ticket holders)",
+      "venue": "Inside Voices, basement of The American, 926 Main St",
       "city": "Vancouver",
-      "description": "[run443 Dec 15 16:50 PST] 8 TICKETS LEFT of 50 - pacificspirit reshared helixandchief's story at 2pm today ('8 tickets left for NYE with Dane and I', ticket link to RA 2594942). NOT HELD: gmail swept with live positive control, no RA purchase. At this drain it likely sells out within days - buy now if wanted. || Pacific Rhythm NYE. Extended b2b of disco + house, complimentary cocktail, CAPACITY 50. RA 2594942. Dec 31 eve calendar-clear.",
+      "description": "[run462 Dec 18 20:45 PST] VENUE NOW PUBLIC: poster on pacific_rhythm's own story (18:52) prints 'INSIDE VOICES - located in the basement of The American at 926 Main St'. Count on the card: 9 TICKETS LEFT (UP from 8 on Dec 15 - a released seat, soldout-can-reverse). Dane b2b DJ D.Dee, Thu Dec 31 10pm-late, tickets RA 2594942. NOT HELD (run443 gmail sweep w/ positive control). [run443 Dec 15 16:50 PST] 8 TICKETS LEFT of 50 - pacificspirit reshared helixandchief's story at 2pm today ('8 tickets left for NYE with Dane and I', ticket link to RA 2594942). NOT HELD: gmail swept with live positive control, no RA purchase. At this drain it likely sells out within days - buy now if wanted. || Pacific Rhythm NYE. Extended b2b of disco + house, complimentary cocktail, CAPACITY 50. RA 2594942. Dec 31 eve calendar-clear.",
       "priority": "urgent",
       "price": "$50 CAD",
       "tags": [
@@ -7322,7 +7322,87 @@
       "ticket_url": "https://www.ticketweb.ca/event/tara-clerkin-trio-the-fox-cabaret-tickets/14345384",
       "source_account": "foxcabaret",
       "found_at": "2026-12-19T00:47:32.667712+00:00"
+    },
+    {
+      "id": "gab-rhome-redlight-village-studios-2027-01-15",
+      "name": "GAB RHOME (Anjunadeep / All Day I Dream) — Red Light at Village Studios",
+      "date": "2027-01-15",
+      "time": "10:00 PM - late",
+      "venue": "Village Studios, 1024 Davie St",
+      "city": "Vancouver",
+      "description": "JUST ANNOUNCED Dec 18. Montreal deep/melodic house — releases on Anjunadeep + All Day I Dream, percussion-driven, house/tribal/disco. Support: Stereo Gummy Bear, Benjamin J, SEVIII. Artwork showcase + streetwear vendors in the room. Presented by Red Light (@redlight.yvr, boutique house series, followed by public_disco). Tickets via Ticketweb CA$28.21-46.68. Calendar clear Jan 15.",
+      "priority": "watch",
+      "price": "CA$28.21-46.68 (Ticketweb)",
+      "tags": [
+        "melodic-house",
+        "organic-house",
+        "small-venue",
+        "art"
+      ],
+      "post_url": "https://www.instagram.com/p/DhGjVnqKr9B/",
+      "source_account": "villagestudioslife",
+      "found_at": "2026-12-19T12:44:03.569829+00:00"
+    },
+    {
+      "id": "nye-at-the-clubhouse-drummond-dome-2026-12-31",
+      "name": "NYE at The Clubhouse — Drummond Dome (secret-ish Point Grey house, 3 floors)",
+      "date": "2026-12-31",
+      "time": "8:00 PM - 8:00 AM (poster; eventbrite prints 7pm-7am with known -07:00 tz smell — poster trusted)",
+      "venue": "Drummond Drive, Point Grey (house party, exact number with ticket)",
+      "city": "Vancouver",
+      "description": "Most had-to-know-someone option in the NYE fork: 12-hour 3-floor house party on Drummond Dr presented by drummond dome. Lineup: maxey, kozue, apollo, proche, sayang, rec12, pachinko machine, wsuptiger, ktaways, sn00z. Dress theme: your favourite 60s/70s/80s/90s. Halloween-edition sequel (location tag IYKYK). Maxey = Bar Corso resident, van_lefan/lobestudio_ orbit. eventbrite.ca/e/nye-on-1969-tickets-2006674006973 live at find, $36.24-44.26.",
+      "priority": "watch",
+      "price": "$36.24-44.26 CAD (eventbrite)",
+      "tags": [
+        "nye",
+        "house-party",
+        "underground",
+        "secret-location",
+        "house",
+        "disco"
+      ],
+      "post_url": "https://www.instagram.com/p/DhFLnqQJftu/",
+      "source_account": "maxeytaxey",
+      "found_at": "2026-12-19T12:44:03.570106+00:00"
+    },
+    {
+      "id": "whitecaps-mls-cup-victory-parade-2026-12-19",
+      "name": "Whitecaps MLS Cup VICTORY PARADE — today 2pm, Pacific Blvd",
+      "date": "2026-12-19",
+      "time": "2:00 PM",
+      "venue": "Pacific Blvd, Davie St to Plaza of Nations",
+      "city": "Vancouver",
+      "description": "First Caps championship parade since 1979. Route: Pacific Blvd from Davie to Plaza of Nations, then trophy lift + remarks + food trucks at the Plaza. Free, no ticket. HONEST TIMING NOTE: your 3:00 PM WIRELESS appointment collides — you could catch the 2pm start along Pacific Blvd for ~40 min, not the trophy lift. Follows the MLS final you tracked Fri.",
+      "priority": "standard",
+      "price": "free",
+      "tags": [
+        "community",
+        "city-event",
+        "one-off"
+      ],
+      "post_url": "https://www.instagram.com/p/DhHj6IpP77I/",
+      "source_account": "offside/curiocityvancouver",
+      "found_at": "2026-12-19T12:44:03.570112+00:00"
+    },
+    {
+      "id": "helena-deland-fox-cabaret-2027-03-23",
+      "name": "Helena Deland w/ La Ren",
+      "date": "2027-03-23",
+      "time": "doors TBA (evening), 19+",
+      "venue": "Fox Cabaret",
+      "city": "Vancouver",
+      "description": "Montreal art-pop/ambient songwriter (Hildegard w/ Ouri) in the Fox's small room, opener La Ren. Just announced Dec 18 via Fox story; tour page modo-live.com. Tue evening, his calendar clear. Price unread (TicketWeb bot wall).",
+      "priority": "standard",
+      "price": "TBA (TicketWeb)",
+      "tags": [
+        "live-music",
+        "intimate",
+        "art-pop"
+      ],
+      "source_account": "foxcabaret",
+      "ticket_url": "https://modo-live.com/custom_category/helena-deland/",
+      "found_at": "2026-12-19T16:42:14.238538+00:00"
     }
   ],
-  "last_updated": "2026-12-19T00:47:32.667715+00:00"
+  "last_updated": "2026-12-19T16:42:14.238752+00:00"
 }
