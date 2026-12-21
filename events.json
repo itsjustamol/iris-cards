@@ -7464,7 +7464,67 @@
       "ticket_url": "https://kwstudios.ca/events",
       "source_account": "vansynthmeet",
       "found_at": "2026-12-20T08:40:51.022405+00:00"
+    },
+    {
+      "id": "amber-walrus-pnw-dinner-2027-01-12",
+      "name": "AMBER x The Walrus and the Carpenter - six-course PNW coastal dinner",
+      "date": "2027-01-12",
+      "time": "evening (seating times on OpenTable; exact hour not printed on card)",
+      "venue": "Amber, 99 Powell St, Gastown",
+      "city": "Vancouver",
+      "description": "One night only: Chef Jordy Waters of Seattle's The Walrus and the Carpenter (the Renee Erickson oyster institution) cooks with Chef Ryan Mills of Amber. Six courses: Fanny Bay + Olympia oysters head to head, shima aji crudo, manila clams w/ smoked oyster + bacon XO, roasted black cod, dry-aged duck, caramel apple mille-feuille. Optional wine pairings. $99pp, tickets via OpenTable experience (amber bio link tray). THE amber x walrus collab the scout watched for since mid-Dec - grid card DhB1fp9GBBp posted Dec 16. One-night seated dinner = real capacity cap; OpenTable blocks our availability probes (curl AND browser), so book sooner than later. His Tue Jan 12 has daytime meetings only, evening clear.",
+      "priority": "watch",
+      "price": "$99pp + optional wine pairing",
+      "tags": [
+        "supper-club",
+        "community-dinner",
+        "collab",
+        "gastown",
+        "one-night"
+      ],
+      "post_url": "https://www.instagram.com/p/DhB1fp9GBBp/",
+      "ticket_url": "https://www.opentable.ca/booking/experiences-availability?rid=1495831&experienceId=882598",
+      "source_account": "amber99powell",
+      "found_at": "2026-12-20T20:48:13.458022+00:00"
+    },
+    {
+      "id": "infidels-jam-session-tyrant-2026-12-20",
+      "name": "Fifth Annual Infidels Jam Session - Chris Fraser Trio + improv karaoke",
+      "date": "2026-12-20",
+      "time": "8:00 PM - late",
+      "venue": "Tyrant Studios, 1019 Seymour St",
+      "city": "Vancouver",
+      "description": "TONIGHT: The Infidels Jazz annual jam session, 5th edition. Chris Fraser Trio + improv karaoke, all jazz/improvising musicians welcome (bring your instrument). Fundraiser for the Greater Vancouver Food Bank, admission by donation, 19+. Casual, community register - the anti-ticketed option in tonight's crowded fork.",
+      "priority": "standard",
+      "price": "by donation (GVFB fundraiser)",
+      "tags": [
+        "jazz",
+        "jam-session",
+        "community",
+        "fundraiser",
+        "same-day"
+      ],
+      "source_account": "theinfidelsjazz",
+      "found_at": "2026-12-20T20:48:13.458341+00:00"
+    },
+    {
+      "id": "bar-gobo-worst-kept-secrets-2026-12-20",
+      "name": "worst.kept.secrets at Bar Gobo",
+      "date": "2026-12-20",
+      "time": "7:00-11:00 PM",
+      "venue": "Bar Gobo, 237 Union St",
+      "city": "Vancouver",
+      "description": "TONIGHT: gobo story card, guest selector worst.kept.secrets (149-follower micro account, followed by christabelle.club) spinning Sun Dec 20 7-11pm. Poster says reservations encouraged (bargobo.com); no cover printed. Classic same-day gobo booking, story was the only channel.",
+      "priority": "standard",
+      "price": "no cover printed",
+      "tags": [
+        "vinyl",
+        "listening-bar",
+        "gobo"
+      ],
+      "source_account": "bar.gobo",
+      "found_at": "2026-12-21T00:41:35.195810+00:00"
     }
   ],
-  "last_updated": "2026-12-20T08:40:51.022623+00:00"
+  "last_updated": "2026-12-21T00:41:35.196052+00:00"
 }
