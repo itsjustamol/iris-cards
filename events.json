@@ -7524,7 +7524,66 @@
       ],
       "source_account": "bar.gobo",
       "found_at": "2026-12-21T00:41:35.195810+00:00"
+    },
+    {
+      "id": "rtr-academy-dj-course-enrol-by-2026-12-31",
+      "name": "RTR Academy - DJ Course (10% off if enrolled by Dec 31)",
+      "date": "2026-12-31",
+      "time": "flexible - two weekly sessions, you pick days/times on the application",
+      "venue": "In person (Vancouver, ride.therave) or online",
+      "city": "Vancouver",
+      "description": "ride.therave launched a DJ course - application-based (forms.gle/mf79mu8sSaWwG2mZ6), preferred start date + two weekly session slots chosen by you, in-person or online, optional mix submission. NO price printed anywhere - fees are quoted after they review your application (do not guess one); pay-in-full saves $100, and applying + completing enrolment by DEC 31 2026 takes 10% off the course fee. That deadline is the date on this card, not an event date. DJ workshops are explicitly on the wanted list and this is the first structured course from a Vancouver crew we track. Questions: management@ridetherave.org. Surfaced as an APPLY HERE story link sticker Dec 20.",
+      "priority": "watch",
+      "price": "unpublished - quoted after application review; 10% off if enrolled by Dec 31",
+      "tags": [
+        "dj-workshop",
+        "course",
+        "ride.therave"
+      ],
+      "post_url": "https://www.instagram.com/ride.therave/",
+      "source_account": "ride.therave",
+      "found_at": "2026-12-21T08:41:55.053606+00:00"
+    },
+    {
+      "id": "slice-craft-coven-junk-journaling-2026-12-21",
+      "name": "Craft Coven: Astrology + Tarot Junk Journaling w/ @lkartstudios",
+      "date": "2026-12-21",
+      "time": "7:00-8:30pm",
+      "venue": "Slice of Life, 1636 Venables St",
+      "city": "Vancouver",
+      "description": "TONIGHT - one-off craft workshop from the weekly Slice card; also Clay Club 5-9 + Clocktower games night 6-9 same evening. Sign up via slicevancouver.ca link in bio (no price printed on the card). Evening is clear on his calendar.",
+      "priority": "standard",
+      "price": "see slicevancouver.ca",
+      "tags": [
+        "crafts",
+        "workshop",
+        "slice",
+        "community"
+      ],
+      "post_url": "https://www.instagram.com/p/DhNFWQ1jCrG/",
+      "source_account": "slicevancouver",
+      "found_at": "2026-12-21T12:41:39.506053+00:00"
+    },
+    {
+      "id": "slice-collage-night-sadmagazine-2026-12-22",
+      "name": "Collage Night w/ @sadmagazine",
+      "date": "2026-12-22",
+      "time": "7:00-9:00pm",
+      "venue": "Slice of Life, 1636 Venables St",
+      "city": "Vancouver",
+      "description": "One-off collage workshop with SAD Magazine (Slice gallery sponsor); gestural life drawing 7-9 + Lego Land 5-9 same night. Sign up via slicevancouver.ca link in bio (no price printed). Note Slice holiday hours: Dec 24 reduced 10-4, Dec 25 CLOSED, weekend life drawing moves to 10:30am-12:30pm.",
+      "priority": "standard",
+      "price": "see slicevancouver.ca",
+      "tags": [
+        "crafts",
+        "workshop",
+        "slice",
+        "community"
+      ],
+      "post_url": "https://www.instagram.com/p/DhNFWQ1jCrG/",
+      "source_account": "slicevancouver",
+      "found_at": "2026-12-21T12:41:39.506342+00:00"
     }
   ],
-  "last_updated": "2026-12-21T00:41:35.196052+00:00"
+  "last_updated": "2026-12-21T12:41:39.506348+00:00"
 }
