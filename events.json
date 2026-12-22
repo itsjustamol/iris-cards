@@ -4628,9 +4628,9 @@
       "time": "23:59-06:00",
       "venue": "TBA",
       "city": "Vancouver",
-      "description": "Vancouver underground Christmas Eve tradition — JP-91 open to close.",
+      "description": "Vancouver underground Christmas Eve tradition — JP-91 open to close. | run477 Dec 21: vantekgroup story \"PHASE 2 TICKETS OUT NOW\" (first-party, OCRd). RA Cloudflare-blocked; ladder range CA$11-27.45 via oazis mirror. Still buyable.",
       "priority": "standard",
-      "price": "$16.45 Phase 1 InStock",
+      "price": "Phase 2 on sale (ladder CA$11-27.45; Phase 1 $16.45 elapsed)",
       "tags": [
         "techno",
         "allnighter"
@@ -5521,9 +5521,9 @@
       "time": "TBA",
       "venue": "Vantek Warehouse",
       "city": "Vancouver",
-      "description": "ONSALE IS LIVE (read Dec 11 12:40pm PST): Phase 1 $55 onsale, Phases 2/3/Final ($67.50/$77.50/$90) upcoming, zero sold-out markers. Sat Mar 13 2027 23:00-06:00, Vantek Warehouse 1201 Franklin St. Berlin/Madrid live-vocal techno duo (Al + Caar), Vancouver debut. Price ladder not a sellout clock, but Phase 1 is the cheap window. | Dec 14 story card: \"PHASE 1: 70% SOLD OUT\".",
+      "description": "ONSALE IS LIVE (read Dec 11 12:40pm PST): Phase 1 $55 onsale, Phases 2/3/Final ($67.50/$77.50/$90) upcoming, zero sold-out markers. Sat Mar 13 2027 23:00-06:00, Vantek Warehouse 1201 Franklin St. Berlin/Madrid live-vocal techno duo (Al + Caar), Vancouver debut. Price ladder not a sellout clock, but Phase 1 is the cheap window. | Dec 14 story card: \"PHASE 1: 70% SOLD OUT\". | PATCH Dec 21 run478: vantek story \"PHASE 2 | AVAILABLE NOW\" with RA link sticker — Phase 1 window is over; $67.50 is the live tier.",
       "priority": "watch",
-      "price": "$55 Phase 1 — 70% SOLD OUT per vantek story card Dec 14 (ladder to $90)",
+      "price": "Phase 2 $67.50 on sale (Dec 21 story: \"PHASE 2 AVAILABLE NOW\"; Phase 1 $55 was 70% sold Dec 14; ladder to $90)",
       "tags": [
         "live electronic",
         "warehouse",
@@ -5858,7 +5858,7 @@
       "time": "23:00-06:00",
       "venue": "Vantek Warehouse, 1201 Franklin St",
       "city": "Vancouver",
-      "description": "Just announced Dec 9. Temudo brings contemporary techno (Klockworks, Blueprint, Hayes, FUSE) with spontaneous Ableton live sets; locals Ellara, Kish, Popu support. Phase 1 $27.45 all-in ONSALE, ladder to $38.45/$49.40 — price ladder, no sellout markers yet. Calendar clear Jan 9 (denom-gated read).",
+      "description": "Just announced Dec 9. Temudo brings contemporary techno (Klockworks, Blueprint, Hayes, FUSE) with spontaneous Ableton live sets; locals Ellara, Kish, Popu support. Phase 1 $27.45 all-in ONSALE, ladder to $38.45/$49.40 — price ladder, no sellout markers yet. Calendar clear Jan 9 (denom-gated read). | NOTE: NOT a fork with diy_rave Jan 9 — the ambient show is 1-6 PM, Temudo is 11pm-6am; both are doable same day. Story re-pushed Dec 21.",
       "priority": "standard",
       "price": "$27.45-$49.40 CAD",
       "ticket_url": "https://ra.co/events/2581909",
@@ -7032,25 +7032,6 @@
       "found_at": "2026-12-17T20:51:28.935213+00:00"
     },
     {
-      "id": "jp91-all-night-long-xmas-eve-2026-12-24",
-      "name": "JP-91 ALL NIGHT LONG - Vantek (Christmas Eve)",
-      "date": "2026-12-24",
-      "time": "11:59pm-6am",
-      "venue": "TBA, Vancouver (secret location by design)",
-      "city": "Vancouver",
-      "description": "VENUE RESOLVED run455: TBA-by-design on RA, 3rd annual FOG Xmas Eve tradition. JP-91 all night + DK PAU, POPU. Techno. Phase 1 $15. Dec 24 calendar: only 3pm meeting.",
-      "priority": "standard",
-      "price": "$15 phase 1",
-      "tags": [
-        "techno",
-        "all-night-long",
-        "christmas-eve"
-      ],
-      "ticket_url": "https://ra.co/events/2578524",
-      "source_account": "vantekgroup",
-      "found_at": "2026-12-17T20:51:28.935218+00:00"
-    },
-    {
       "id": "fox-room-sesh-open-decks-2026-12-17",
       "name": "ROOM SESH open decks - Fox Cabaret Projection Room",
       "date": "2026-12-17",
@@ -7161,25 +7142,6 @@
       "ticket_url": "https://ra.co/events/2586880",
       "source_account": "relik.events",
       "found_at": "2026-12-18T00:51:53.999259+00:00"
-    },
-    {
-      "id": "vantek-temudo-warehouse-2027-01-09",
-      "name": "VANTEK: Temudo",
-      "date": "2027-01-09",
-      "time": "11pm-6am",
-      "venue": "Vantek Warehouse, 1201 Franklin St",
-      "city": "Vancouver",
-      "description": "Temudo (Klockworks/Blueprint/Hayes contemporary techno) + Ellara, kish, POPU. From $25, 19+. Sat Jan 9, calendar clear.",
-      "priority": "standard",
-      "price": "from $25 CAD",
-      "tags": [
-        "vantek",
-        "techno",
-        "warehouse"
-      ],
-      "ticket_url": "https://ra.co/events/2581909",
-      "source_account": "vantekgroup",
-      "found_at": "2026-12-18T00:51:53.999269+00:00"
     },
     {
       "id": "voulez-vous-biltmore-nye-2026-12-31",
@@ -7452,16 +7414,16 @@
       "time": "doors 2pm, event 2:30-5:30pm",
       "venue": "KW Studios, 111 W Hastings St",
       "city": "Vancouver",
-      "description": "VSM afternoon of live hardware electronic/ambient sets. Sunday daytime, calendar clear. $20 advance via kwstudios.ca/events (poster-printed; showpass slug not yet published - prior VSM events moved to showpass, re-check), $25 door.",
+      "description": "VSM afternoon of live hardware electronic/ambient sets. Sunday daytime, calendar clear. $20 advance via kwstudios.ca/events (poster-printed; showpass slug not yet published - prior VSM events moved to showpass, re-check), $25 door. | SHOWPASS NOW LIVE (found run477 Dec 21): showpass.com/vsm-presents-chroma-ii, GA $20, venue confirmed KW Studios 111 W Hastings. TIME CONFLICT unsettled: poster/kwstudios said doors 2pm event 2:30-5:30pm; showpass starts_on reads 1:30-4:30pm PST. Two first-party sources disagree - re-check closer to date, say both until settled.",
       "priority": "standard",
-      "price": "$20 adv / $25 door",
+      "price": "$20 GA (showpass, live Dec 21)",
       "tags": [
         "live-electronic",
         "ambient",
         "synth",
         "vancouver"
       ],
-      "ticket_url": "https://kwstudios.ca/events",
+      "ticket_url": "https://www.showpass.com/vsm-presents-chroma-ii/",
       "source_account": "vansynthmeet",
       "found_at": "2026-12-20T08:40:51.022405+00:00"
     },
@@ -7583,7 +7545,26 @@
       "post_url": "https://www.instagram.com/p/DhNFWQ1jCrG/",
       "source_account": "slicevancouver",
       "found_at": "2026-12-21T12:41:39.506342+00:00"
+    },
+    {
+      "id": "bar-gobo-sneaky-monday-2026-12-21",
+      "name": "bar gobo — Sneaky Monday service (one-off, open tonight)",
+      "date": "2026-12-21",
+      "time": "opens 5pm; extended happy hour 5-7pm",
+      "venue": "bar gobo, 237 Union St",
+      "city": "Vancouver",
+      "description": "Gobo is normally Wed-Sun; tonight they posted \"Gobo is open tonight! Sneaky Monday service\" with extended happy hour 5 to 7. One-off Monday opening at the vinyl hi-fi wine bar, walk-in. No guest selector named on the card — this is a bonus service night, not a billed DJ night. Story-only, nothing on the grid (as usual for gobo).",
+      "priority": "standard",
+      "price": "no cover",
+      "source_account": "bar.gobo",
+      "tags": [
+        "vinyl",
+        "hi-fi",
+        "wine-bar",
+        "same-day"
+      ],
+      "found_at": "2026-12-22T00:42:44.754102+00:00"
     }
   ],
-  "last_updated": "2026-12-21T12:41:39.506348+00:00"
+  "last_updated": "2026-12-22T00:42:44.754438+00:00"
 }
