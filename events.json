@@ -4850,9 +4850,9 @@
    "time": "22:00-07:00",
    "venue": "TBA",
    "city": "Vancouver",
-   "description": "PRICE DEADLINE: GA $30 is last chance \u2014 final release $40 starts WED DEC 23 at 12pm (their story, Dec 22). 7-year anniversary, tickets on RA (2586615). Big resident crew pool (Doostah, J.Bone, Cynikil, Chrissy Es, Ruffneck Sound, Elohel, David Alcaniz + more).",
-   "priority": "urgent",
-   "price": "$30 GA until Wed Dec 23 12pm, then $40 final release",
+   "description": "PRICE DEADLINE: GA $30 is last chance \u2014 final release $40 starts WED DEC 23 at 12pm (their story, Dec 22). 7-year anniversary, tickets on RA (2586615). Big resident crew pool (Doostah, J.Bone, Cynikil, Chrissy Es, Ruffneck Sound, Elohel, David Alcaniz + more). || PATCH run489 (Dec 23 12:55 PST): the $30 deadline has PASSED (noon today). Final release $40 is the live price. De-urgented to standard - still in the Dec 26 fork.",
+   "priority": "standard",
+   "price": "$40 final release ($30 tier died Wed Dec 23 12pm - deadline elapsed)",
    "tags": [
     "techno",
     "warehouse",
@@ -5083,7 +5083,7 @@
    "time": "11:00 PM - 4:00 AM",
    "venue": "Village Studios, 1022 Davie St BSMT (basement)",
    "city": "Vancouver",
-   "description": "TICKET CHANNEL NOW LIVE (Dec 14): dedicated ticketweb page 15072693 is linked from the villagestudios.life event page \u2014 the stale Kevin Shiu slug-reuse is resolved. New poster (OCRd Dec 14) confirms: Sat Dec 26 Boxing Day, 11PM-4AM, 1022 Davie St BSMT, FREE RSVP BEFORE MIDNIGHT via villagestudios.life, 19+. Lullaby (secret-location forest-rave crew, best taste fit on file) x Deep Down Inside. LINEUP NOT PRINTED on the poster and still unannounced \u2014 classic Lullaby secrecy; watch lullabyyvr stories. RSVP IS FREE AND THESE CAP \u2014 grab the RSVP now rather than waiting for the lineup. Page body copy is still stale Kevin Shiu text; poster + ticket link are the authority. Ticketweb price tiers unread (bot-walled to curl AND empty-body in browser); do not quote a paid price. Calendar Dec 26 clear (live read Dec 14).",
+   "description": "TICKET CHANNEL NOW LIVE (Dec 14): dedicated ticketweb page 15072693 is linked from the villagestudios.life event page \u2014 the stale Kevin Shiu slug-reuse is resolved. New poster (OCRd Dec 14) confirms: Sat Dec 26 Boxing Day, 11PM-4AM, 1022 Davie St BSMT, FREE RSVP BEFORE MIDNIGHT via villagestudios.life, 19+. Lullaby (secret-location forest-rave crew, best taste fit on file) x Deep Down Inside. LINEUP NOT PRINTED on the poster and still unannounced \u2014 classic Lullaby secrecy; watch lullabyyvr stories. RSVP IS FREE AND THESE CAP \u2014 grab the RSVP now rather than waiting for the lineup. Page body copy is still stale Kevin Shiu text; poster + ticket link are the authority. Ticketweb price tiers unread (bot-walled to curl AND empty-body in browser); do not quote a paid price. Calendar Dec 26 clear (live read Dec 14). || PATCH run489 (Dec 23 12:55 PST): LINEUP OUT - the owed watch CLOSES. Grid post DhG9EDit2IJ (Dec 18) caption: 'Four acts. Seven artists. One dance floor', Sat Dec 26 @ villagestudioslife, FREE RSVP BEFORE MIDNIGHT, LIMITED CAPACITY, link in bio. Tagged artists (7): imi_, stayalii, e.0rellana, estebanllugcha, topboyslr, arannmo, mora.grvs (crews: coastalgroove_yvr, avvit.productions). Lullaby bio now links ticketweb 15072693 DIRECTLY. Ticketweb still bot-walled this run ('Browsing Activity Paused') - price tiers remain unread; the FREE RSVP line is first-party and stands.",
    "priority": "urgent",
    "price": "FREE RSVP before midnight (poster-confirmed) / paid tier on ticketweb, price unread (botwalled)",
    "tags": [
@@ -6380,7 +6380,7 @@
    "time": "night (all night, one room)",
    "venue": "Soma Music Hub",
    "city": "Vancouver",
-   "description": "Jay Tripwire debut at Soma - all night, all vinyl (400+ releases), bringing the dot.mixer. Decades-deep Vancouver house legend (fabric London lineage). ACCESS CHANNEL RESOLVED run431: linktr.ee/somamusichub carries only (1) formamusicproduction.rsvpify.com (Cloudflare interactive challenge, unreadable headless) and (2) a Google access form 'SOMA MUSIC HUB \u2014 ACCESS FORM' (forms.gle/GDdS8gp5LTADtiJ89): add +1 (672) 952-7118 to contacts to receive updates about gatherings. So entry is community/access-form gated, no public ticket page, no price \u2014 to attend, submit the access form / text the number, do NOT quote availability. Calendar clear that evening (3pm meeting only); Christmas Eve so family plans may trump. | CHANNEL UPDATE run485 (Dec 22 20:50): PUBLIC RA LISTING NOW LIVE \u2014 ra.co/events/2614968, surfaced via somamusichub story link sticker ('JAY TRIPWIRE \u2014 MEET THE ARTIST, DEC. 24' card, reshared by nosignalcommunity w/ dahlias.on.jupiter + letsbefrancmusic). Supersedes 'access-form only, no public ticket page'. Price/tiers UNREAD (RA Cloudflare block persists, 10th run); access form remains a parallel channel.",
+   "description": "Jay Tripwire debut at Soma - all night, all vinyl (400+ releases), bringing the dot.mixer. Decades-deep Vancouver house legend (fabric London lineage). ACCESS CHANNEL RESOLVED run431: linktr.ee/somamusichub carries only (1) formamusicproduction.rsvpify.com (Cloudflare interactive challenge, unreadable headless) and (2) a Google access form 'SOMA MUSIC HUB \u2014 ACCESS FORM' (forms.gle/GDdS8gp5LTADtiJ89): add +1 (672) 952-7118 to contacts to receive updates about gatherings. So entry is community/access-form gated, no public ticket page, no price \u2014 to attend, submit the access form / text the number, do NOT quote availability. Calendar clear that evening (3pm meeting only); Christmas Eve so family plans may trump. | CHANNEL UPDATE run485 (Dec 22 20:50): PUBLIC RA LISTING NOW LIVE \u2014 ra.co/events/2614968, surfaced via somamusichub story link sticker ('JAY TRIPWIRE \u2014 MEET THE ARTIST, DEC. 24' card, reshared by nosignalcommunity w/ dahlias.on.jupiter + letsbefrancmusic). Supersedes 'access-form only, no public ticket page'. Price/tiers UNREAD (RA Cloudflare block persists, 10th run); access form remains a parallel channel. | CONFIRMED first-party Dec 23 (his own story): a 7-HOUR vinyl set tomorrow night, dot.mixer in tow.",
    "priority": "standard",
    "price": "access-form gated, no public price",
    "tags": [
@@ -7251,7 +7251,7 @@
    "time": "1:00 PM - 6:00 PM (poster now prints 1-6pm; first card said 1-8pm)",
    "venue": "A254 Studios",
    "city": "Vancouver",
-   "description": "diy_rave (the open-decks crew) debut AMBIENT show at A254 Studios: lay, melt, ponder inside a labyrinth of woven veils and organic light sculptures by @soratora. Lineup: Crybaby, pl.exi, Xiumei, Deseo World, Music With You. SELLING FAST: their Dec 19 story says early bird AND tier 1 SOLD OUT within ~24h of announce; gigpit event-level isSoldOut still false, price range now $5.47-20.96 so only upper tiers remain. Grab soon if going - cheap daytime ambient/listening, dead on profile. Stacks before Denizens 4pm + Vantek Temudo 11pm the same Saturday.",
+   "description": "diy_rave (the open-decks crew) debut AMBIENT show at A254 Studios: lay, melt, ponder inside a labyrinth of woven veils and organic light sculptures by @soratora. Lineup: Crybaby, pl.exi, Xiumei, Deseo World, Music With You. SELLING FAST: their Dec 19 story says early bird AND tier 1 SOLD OUT within ~24h of announce; gigpit event-level isSoldOut still false, price range now $5.47-20.96 so only upper tiers remain. Grab soon if going - cheap daytime ambient/listening, dead on profile. Stacks before Denizens 4pm + Vantek Temudo 11pm the same Saturday. || PATCH run489 (Dec 23 ~13:00 PST): CHANNEL ALIVE, BUYABLE. The run488 'unreadable' probe was hitting gigpit.LIVE, a LAPSED TWIN DOMAIN now parked on ad-arbitrage (208.91.197.27, ns1/ns2.domain.com, confirmed cross-resolver) - NEVER probe .live again. Canonical gigpit.CA reads clean via curl: isSoldOut false, isPaused false, 4 ticket tiers $5/$10/$15/$20 in payload, display floor $5.47, sales pause Jan 9 21:00Z (1pm PST showtime).",
    "priority": "urgent",
    "price": "$15-21 remaining tiers (was $5-15)",
    "tags": [
@@ -7585,7 +7585,48 @@
     "analog"
    ],
    "found_at": "2026-12-23T00:42:48.251096+00:00"
+  },
+  {
+   "id": "sofar-y2k-craft-rave-2027-01-30",
+   "name": "Y2K Craft Rave - Sofar Sounds (craft night + DJ party)",
+   "date": "2027-01-30",
+   "time": "doors 7:30 PM, show 8:00 PM, 4 hrs",
+   "venue": "Secret location, Mount Pleasant (revealed 36h before, nearest stn Broadway-City Hall)",
+   "city": "Vancouver",
+   "description": "Sofar secret-location one-off: a Y2K-themed craft rave - come dance AND craft. Alcohol for purchase, mix of chairs + floor seating. Dead centre of the crafts-plus-casual-social column with the had-to-know-someone shape. CA$40, live and not sold out at find (Dec 23). Calendar clear Jan 30 (denom-gated).",
+   "priority": "standard",
+   "price": "CA$40",
+   "tags": [
+    "crafts",
+    "community",
+    "dj",
+    "secret-location",
+    "y2k"
+   ],
+   "ticket_url": "https://sofarsounds.com/events/68666",
+   "source_account": "sofarvancouver",
+   "found_at": "2026-12-24T00:47:54.999368+00:00"
+  },
+  {
+   "id": "vantek-aerea-live-2027-03-13",
+   "name": "VANTEK: AEREA (LIVE) - Vancouver debut",
+   "date": "2027-03-13",
+   "time": "23:00-06:00",
+   "venue": "Vantek Warehouse, 1201 Franklin St",
+   "city": "Vancouver",
+   "description": "AEREA Vancouver debut, full live techno set at the warehouse. Phase 1 SOLD OUT within days of announce (their Dec 23 story); Phase 2 onsale ~$40+ on RA 2595718. Phase ladder, not a sellout clock - but phase 1 moving that fast means do not sit on it for months. Calendar clear Mar 13 (denom-gated).",
+   "priority": "standard",
+   "price": "Phase 2 ~$40+ (Phase 1 sold out)",
+   "tags": [
+    "techno",
+    "warehouse",
+    "live-set",
+    "vantek"
+   ],
+   "ticket_url": "https://ra.co/events/2595718",
+   "source_account": "vantekgroup",
+   "found_at": "2026-12-24T00:47:54.999802+00:00"
   }
  ],
- "last_updated": "2026-12-23T00:42:48.251526+00:00"
+ "last_updated": "2026-12-24T00:47:54.999807+00:00"
 }
