@@ -4644,9 +4644,9 @@
    "name": "VANTEK: Countdown 2027 \u2014 NYE, 4 stages w/ Capsule Format, Cynikil, Ruffneck Sound 604",
    "date": "2026-12-31",
    "time": "22:00-10:00",
-   "venue": "TBA",
+   "venue": "Secret location (4 rooms incl The Tunnel + The Loft)",
    "city": "Vancouver",
-   "description": "NOW IN PHASE 4 pricing (story Dec 22). Full lineup out: Alokin, Behrad Tehrani, C. Reyes, Cataria b2b C-Star, David Alcaniz b2b The C, DJ Cool Dad, Doostah, Edgar Cal, Elohel, Goa Pete, Harley B, Howley, Ignasi, Kardano, Keepsix, Madam Lola, Med!c, Mozya, Nead, Not Lazy, Popu b2b Fizch, Sweetnothing, Xandr b2b JBone. 4 stages, secret location, 10pm-late. Capsule Format + Ruffneck Sound + Cynikil. RA 2594259.",
+   "description": "STAGE STRUCTURE CORRECTED Dec 24 (grid DhEApqPE_fR \"CAPSULE - LOFT\" parallels \"RUFFNECK - THE TUNNEL\"): The Tunnel and The Loft are STAGE/ROOM names inside the 4-stage event, not the venue - the Dec 22 \"venue = The Tunnel\" read was one stage announce. Stages known: Ruffneck takeover @ The Tunnel (UKG/breaks/DnB/jungle: DJ Cool Dad, Harley B, Mozya, Not Lazy, Sweetnothing); Capsule @ The Loft (house/tech house/deep tech: C. Reyes, Edgar Cal, Howley, Kardano, NEAD; powered by @synesthesia_sound_system). \"12 hours. 4 stages.\" NOW IN PHASE 4 pricing (story Dec 22). Full lineup: Alokin, Behrad Tehrani, C. Reyes, Cataria b2b C-Star, David Alcaniz b2b The C, DJ Cool Dad, Doostah, Edgar Cal, Elohel, Goa Pete, Harley B, Howley, Ignasi, Kardano, Keepsix, Madam Lola, Med!c, Mozya, Nead, Not Lazy, Popu b2b Fizch, Sweetnothing, Xandr b2b JBone. Capsule Format + Ruffneck Sound + Cynikil. RA 2594259.",
    "priority": "watch",
    "price": "$45 Phase 1 (on sale Dec 1 11am)",
    "tags": [
@@ -4656,7 +4656,8 @@
    ],
    "ticket_url": "https://ra.co/events/2594259",
    "source_account": "vantekgroup story",
-   "found_at": "2026-12-01T08:52:51.891906+00:00"
+   "found_at": "2026-12-01T08:52:51.891906+00:00",
+   "post_url": "https://www.instagram.com/p/DhRGoFZmbfe/"
   },
   {
    "id": "letsadventurevan-christmas-party-2026-12-19",
@@ -4850,7 +4851,7 @@
    "time": "22:00-07:00",
    "venue": "TBA",
    "city": "Vancouver",
-   "description": "PRICE DEADLINE: GA $30 is last chance \u2014 final release $40 starts WED DEC 23 at 12pm (their story, Dec 22). 7-year anniversary, tickets on RA (2586615). Big resident crew pool (Doostah, J.Bone, Cynikil, Chrissy Es, Ruffneck Sound, Elohel, David Alcaniz + more). || PATCH run489 (Dec 23 12:55 PST): the $30 deadline has PASSED (noon today). Final release $40 is the live price. De-urgented to standard - still in the Dec 26 fork.",
+   "description": "PRICE DEADLINE: GA $30 is last chance \u2014 final release $40 starts WED DEC 23 at 12pm (their story, Dec 22). 7-year anniversary, tickets on RA (2586615). Big resident crew pool (Doostah, J.Bone, Cynikil, Chrissy Es, Ruffneck Sound, Elohel, David Alcaniz + more). || PATCH run489 (Dec 23 12:55 PST): the $30 deadline has PASSED (noon today). Final release $40 is the live price. De-urgented to standard - still in the Dec 26 fork. || PATCH run491 (Dec 23 ~21:00 PST): vantekgroup story 'THIS SATURDAY / 7 YEARS OF VANTEK / FINAL RELEASE TICKETS' re-push, RA 2586615 link live. Full 20-DJ story tag list: tommytoinfinity, estebanllugcha, survivor__dj, andreduque08, pragat.iii, vicarms, davidalcanizdj, miss_fit_amy604, chrissyes, mario_dvb, catariadj, javi_popu, iam_medic, _marist_, fizch_co, howley.co, edgar.cal, eddiesantini007, de.vonn___, djgoapete.",
    "priority": "standard",
    "price": "$40 final release ($30 tier died Wed Dec 23 12pm - deadline elapsed)",
    "tags": [
@@ -7626,7 +7627,27 @@
    "ticket_url": "https://ra.co/events/2595718",
    "source_account": "vantekgroup",
    "found_at": "2026-12-24T00:47:54.999802+00:00"
+  },
+  {
+   "id": "wango-lululemon-robson-boxing-day-2026-12-26",
+   "name": "WANGO x Will Sylva: 8-hour house set at lululemon Robson flagship",
+   "date": "2026-12-26",
+   "time": "1:00 PM - 9:00 PM",
+   "venue": "lululemon Robson Street flagship",
+   "city": "Vancouver",
+   "description": "The Boxing Day set amol spotted himself (Dec 16 wango post, first-party caption: ALL DAY LONG at lululemon... 8-hour extended house music session. Come shop, dance and say hi! December 26 | 1PM-9PM, Robson Street). Free retail walk-in, no ticket. Will Sylva (house/UKG, plays b2b with wango) tagged. Daytime slot stacks cleanly before the whole Dec 26 night fork (Inside Voices 5pm, DDI, Jonson afterhours, Vantek 7yr).",
+   "priority": "watch",
+   "price": "free (retail store walk-in)",
+   "tags": [
+    "house",
+    "daytime",
+    "free",
+    "boxing-day"
+   ],
+   "post_url": "https://www.instagram.com/p/DhBVK9SRK_v/",
+   "source_account": "wango_music",
+   "found_at": "2026-12-24T04:45:10.664765+00:00"
   }
  ],
- "last_updated": "2026-12-24T00:47:54.999807+00:00"
+ "last_updated": "2026-12-24T04:45:10.664973+00:00"
 }
