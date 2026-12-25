@@ -5976,9 +5976,9 @@
       "name": "Lullaby: XMAS EVE (secret location)",
       "date": "2026-12-24",
       "time": "11:59pm-6am",
-      "venue": "TBD (secret location)",
+      "venue": "Luna Sound Studios, 150 West Hastings St, Vancouver",
       "city": "Vancouver",
-      "description": "Lullaby Xmas Eve party, Dec 24 23:59 - Dec 25 06:00, techno & house, location TBD/emailed. $0 (free tier live at find) up to $28.23. EB 2006492660561. NOTE Dec 24 is now 2-deep: FOG JP-91 ALL NIGHT LONG (Christmas Eve tradition) is the same night - card should present as pick-one.",
+      "description": "VENUE CONFIRMED Dec 24 22:08 PST: organiser reveal email landed and gave 150 WEST HASTINGS (Luna Sound Studios) - matches the address iris gave at 19:33 from the Dec 12 Lullaby EB venue blob and the Dec 19 Inner Tapes posada. Dec 24 23:59 - Dec 25 06:00 (EB prints duration 6h1m). Lineup NEVER announced: EB description still reads \"Lineup to be announced soon\" at 23:54 PST, 5 min before doors. $0 free tier up to $28.23, EB 2006492660561, order confirmation received 19:22 PST. No door/ID/last-entry conditions published. NOTE Dec 24 was 2-deep: FOG JP-91 ALL NIGHT LONG same night.",
       "priority": "standard",
       "price": "$0-$28.23 (free tier live)",
       "tags": [
@@ -7651,7 +7651,46 @@
       "post_url": "https://www.instagram.com/p/DhBVK9SRK_v/",
       "source_account": "wango_music",
       "found_at": "2026-12-24T04:45:10.664765+00:00"
+    },
+    {
+      "id": "mystic-state-fortress-2027-01-03",
+      "name": "Mystic State (Bristol) + locals - early Sunday deep listening show @ Fortress",
+      "date": "2027-01-03",
+      "time": "doors 7pm, headliner 10pm, done by 12:30am",
+      "venue": "Fortress (fortress_yvr)",
+      "city": "Vancouver",
+      "description": "Early-evening deep + introspective 140/dubstep session: Mystic State (Bristol / Chikara Project) with locals Disociate, Willisist, Captivate, Bronwyn, Vasho. Band says tickets on RA or at the door, so no sellout urgency. Early show, home by 12:30. Calendar clear that evening.",
+      "priority": "standard",
+      "price": "TBC (RA listing blocked to probes; door sales confirmed)",
+      "tags": [
+        "intimate",
+        "140",
+        "dubstep",
+        "listening",
+        "early-show"
+      ],
+      "post_url": "https://www.instagram.com/p/Dgnu25GBP8S/",
+      "source_account": "shahdjs",
+      "found_at": "2026-12-25T08:42:19.691911+00:00"
+    },
+    {
+      "id": "soma-sesh-2-2026-12-26",
+      "name": "SESH 2 at Soma Music Hub",
+      "date": "2026-12-26",
+      "time": "TBD (evening; details expected in their Saturday story)",
+      "venue": "Soma Music Hub",
+      "city": "Vancouver",
+      "description": "SOM> community session, 2nd edition. Confirmed only via their own Dec 25 holiday story: closed Christmas Day, back Saturday for SESH 2. No lineup/time/price posted yet - no grid post as of Dec 25 morning. Another Boxing Day option alongside lululemon day set, DDI, Jonson afterhours, nest 3, relik, vantek.",
+      "priority": "watch",
+      "price": "TBD",
+      "tags": [
+        "community",
+        "music",
+        "boxing-day"
+      ],
+      "source_account": "somamusichub",
+      "found_at": "2026-12-25T16:42:28.970489+00:00"
     }
   ],
-  "last_updated": "2026-12-24T20:42:45.539311+00:00"
+  "last_updated": "2026-12-25T16:42:28.970808+00:00"
 }
