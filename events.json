@@ -7850,7 +7850,48 @@
       "ticket_url": "https://www.exploretock.com/the-garden-strathcona",
       "source_account": "thegardenstrathcona",
       "found_at": "2026-12-26T20:42:36.423362+00:00"
+    },
+    {
+      "id": "som-nye-eduardo-mcgregor-2026-12-31",
+      "name": "SOM> NYE with Eduardo McGregor + Leon V @ Soma Music Hub",
+      "date": "2026-12-31",
+      "time": "TBD (late)",
+      "venue": "Soma Music Hub",
+      "city": "Vancouver",
+      "description": "NYE at the new Soma Music Hub: Eduardo McGregor + Leon V (SOM> roster). Surfaced via Leon V tour-dates card on somamusichub story Dec 26. LIKELY MEMBERS/INVITE ONLY (SESH precedent - no time/price/address ever printed for hub nights). No ticket link published; booking contact somamusichubca@gmail.com. NYE fork option only if he has member access.",
+      "priority": "standard",
+      "price": "unpublished (members/invite)",
+      "tags": [
+        "nye",
+        "house",
+        "members-only",
+        "soma"
+      ],
+      "source_account": "somamusichub",
+      "found_at": "2026-12-27T04:45:03.192573+00:00"
+    },
+    {
+      "id": "basement-bar-james-coyle-nye-2026-12-31",
+      "name": "NYE at The Basement: James Coyle all-night set",
+      "date": "2026-12-31",
+      "time": "9pm-late",
+      "venue": "The Basement (basementbar.vancouver), Gastown",
+      "city": "Vancouver",
+      "description": "Free NYE option: James Coyle of tempo.yvr (decade-long Vancouver house DJ) rings in the new year with an all-night set from 9pm. 19+, NO COVER, no reservations, $11 margaritas all night. The zero-cost walk-in entry in the NYE fork - no ticket needed, just show up.",
+      "priority": "standard",
+      "price": "no cover",
+      "tags": [
+        "nye",
+        "house",
+        "dj",
+        "gastown",
+        "free",
+        "walk-in"
+      ],
+      "post_url": "https://www.instagram.com/p/DhPIC0vJ1_1/",
+      "source_account": "basementbar.vancouver",
+      "found_at": "2026-12-27T08:42:32.789347+00:00"
     }
   ],
-  "last_updated": "2026-12-26T20:42:36.423548+00:00"
+  "last_updated": "2026-12-27T08:42:32.789935+00:00"
 }
