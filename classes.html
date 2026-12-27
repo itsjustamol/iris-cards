@@ -1,31 +1,60 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Classes · Vancouver · early 2027</title><style>
-:root{--bg:#f8f9fa;--card:#ffffff;--line:#e1e4e8;--ink:#1a1c1e;--mut:#5a6169;--acc:#c4713c;--ok:#2d7a42;--warn:#a67c1a;--hot:#c54040}
+/* Theme follows the OS. Light is the default palette; the dark palette is applied
+   only when the device asks for it via prefers-color-scheme. Every colour is a
+   variable so the two themes stay in sync -- a hardcoded hex here is a bug that
+   only shows up in one mode. */
+:root{
+  color-scheme:light dark;
+  --bg:#f8f9fa; --card:#ffffff; --line:#e1e4e8; --ink:#1a1c1e; --mut:#5a6169;
+  --acc:#c4713c; --body:#4a5058; --faint:#7d838b; --foot:#8a9199;
+  --tz-bg:#fdf6f0; --tz-ink:#6b4d35;
+  --pick-bg:#f0f9f2; --pick-line:#6fae7e;
+  --note-bg:#fef9f3; --note-ink:#8b6914; --note-line:#e8d9b8;
+  --good-bg:#f0f9f2; --good-ink:#2d6a3e; --good-line:#b8dfc5;
+  --bad-bg:#fef5f5; --bad-ink:#a83232; --bad-line:#f0c8c8;
+  --link:#2171a8; --link-line:#a8cde0; --link-hover:#1a5a85;
+  --lead-bg:#f4f5f7;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e0f11; --card:#17191c; --line:#24272c; --ink:#ecedef; --mut:#9aa0a8;
+    --acc:#d98b5f; --body:#c3c8ce; --faint:#7d838b; --foot:#6d737a;
+    --tz-bg:#1b1713; --tz-ink:#e8d9cc;
+    --pick-bg:#151d17; --pick-line:#3b5742;
+    --note-bg:#1d1a14; --note-ink:#e3cfa4; --note-line:#332c1d;
+    --good-bg:#151d17; --good-ink:#bfe0c8; --good-line:#243a2b;
+    --bad-bg:#1f1415; --bad-ink:#eec2c2; --bad-line:#3b2426;
+    --link:#8fbcd8; --link-line:#35505f; --link-hover:#b6d8ee;
+    --lead-bg:#141619;
+  }
+}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 ui-sans-serif,-apple-system,"Segoe UI",Inter,sans-serif;padding:28px 18px 64px}
 .wrap{max-width:820px;margin:0 auto}
 h1{font-size:30px;letter-spacing:-.02em;font-weight:650}
 .sub{color:var(--mut);margin-top:6px;font-size:15px}
-.tzbar{margin:18px 0 26px;padding:10px 14px;border-left:3px solid var(--acc);background:#fdf6f0;border-radius:0 8px 8px 0;font-size:14px;color:#6b4d35}
+.tzbar{margin:18px 0 26px;padding:10px 14px;border-left:3px solid var(--acc);background:var(--tz-bg);border-radius:0 8px 8px 0;font-size:14px;color:var(--tz-ink)}
 h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:34px 0 12px;font-weight:600}
-h2 .n{color:#5c6169;margin-left:8px;letter-spacing:0;text-transform:none}
+h2 .n{color:var(--faint);margin-left:8px;letter-spacing:0;text-transform:none}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
-.card.pick{border-color:#6fae7e;background:#f0f9f2}
+.card.pick{border-color:var(--pick-line);background:var(--pick-bg)}
 .card.gone{opacity:.55}
 .row{display:flex;justify-content:space-between;gap:14px;align-items:baseline;flex-wrap:wrap}
 .ttl{font-weight:600;font-size:17px}
 .meta{color:var(--mut);font-size:14px;margin-top:3px}
 .big{font-variant-numeric:tabular-nums;font-weight:650;font-size:17px;color:var(--acc);white-space:nowrap}
-.per{color:#7d838b;font-size:13px;font-weight:400}
-.desc{color:#4a5058;font-size:14.5px;margin-top:8px}
-.note{font-size:13.5px;margin-top:9px;padding:8px 11px;border-radius:7px;background:#fef9f3;color:#8b6914;border:1px solid #e8d9b8}
-.note.good{background:#f0f9f2;color:#2d6a3e;border-color:#b8dfc5}
-.note.bad{background:#fef5f5;color:#a83232;border-color:#f0c8c8}
-a.lnk{display:inline-block;margin-top:10px;margin-right:16px;font-size:13.5px;color:#2171a8;text-decoration:none;border-bottom:1px solid #a8cde0;padding-bottom:1px}
-a.lnk:hover{color:#1a5a85}
-footer{color:#8a9199;font-size:12.5px;margin-top:40px;text-align:center;line-height:1.7}
-.lead{background:#f4f5f7;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 8px;font-size:14.5px;color:#4a5058}
+.per{color:var(--faint);font-size:13px;font-weight:400}
+.desc{color:var(--body);font-size:14.5px;margin-top:8px}
+.note{font-size:13.5px;margin-top:9px;padding:8px 11px;border-radius:7px;background:var(--note-bg);color:var(--note-ink);border:1px solid var(--note-line)}
+.note.good{background:var(--good-bg);color:var(--good-ink);border-color:var(--good-line)}
+.note.bad{background:var(--bad-bg);color:var(--bad-ink);border-color:var(--bad-line)}
+a.lnk{display:inline-block;margin-top:10px;margin-right:16px;font-size:13.5px;color:var(--link);text-decoration:none;border-bottom:1px solid var(--link-line);padding-bottom:1px}
+a.lnk:hover{color:var(--link-hover)}
+footer{color:var(--foot);font-size:12.5px;margin-top:40px;text-align:center;line-height:1.7}
+.lead{background:var(--lead-bg);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 8px;font-size:14.5px;color:var(--body)}
 .lead b{color:var(--ink)}
 </style></head><body><div class="wrap">
 <h1>Classes</h1>
