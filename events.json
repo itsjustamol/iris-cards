@@ -4963,12 +4963,12 @@
     },
     {
       "id": "no-point-nye-platform9-2026-12-31",
-      "name": "Artist Showcase: Into 2027 — No Point x friends at Platform 9 (NYE)",
+      "name": "INTO 2027 - NYE at Platform 9 (lineup confirmed)",
       "date": "2026-12-31",
-      "time": "22:00-05:00",
+      "time": "10pm-late",
       "venue": "Platform9, 390 Industrial Ave",
       "city": "Vancouver",
-      "description": "Card out Dec 22: ARTIST SHOWCASE — INTO 2027. Platform 9, 390 Industrial Ave, Thu Dec 31 10pm-late, Funktion-One. Collab: No Point Music x edu.island x sorenthomasworkshop x genttmusic. RA 2597078 (link sticker live).",
+      "description": "Platform 9 NYE \"INTO 2027\": Cenk b2b Gentt, Edu Isla, Thomas Workshop, &Rea. Funktion-One. 390 Industrial Ave. Lineup + ticket channel confirmed off their Dec 27 story (RA 2597078 + AdmitOne link sticker). Was tracked as No Point x friends teaser; this is the full card.",
       "priority": "watch",
       "price": "$30 early bird (ladder to $50 door)",
       "tags": [
@@ -7234,7 +7234,7 @@
       "time": "8pm-midnight",
       "venue": "Meo, 265 E Pender St, Chinatown",
       "city": "Vancouver",
-      "description": "MEO NYE: Chinatown After Dark — dance + bubbles at midnight. Showpass page LIVE Dec 24 (story link): Early Bird $75, GA $100, 8pm-12am. Pricier supper-club register vs RELIK/vantek.",
+      "description": "MEO NYE: Chinatown After Dark — dance + bubbles at midnight. Showpass page LIVE Dec 24 (story link): Early Bird $75, GA $100, 8pm-12am. Pricier supper-club register vs RELIK/vantek. [run514] Theme card landed: \"'60s nightlife, back in full swing\" - vintage formal, overdressing highly recommended.",
       "priority": "watch",
       "price": "Early Bird $75 / GA $100",
       "tags": [
@@ -7419,7 +7419,7 @@
       "time": "1:30pm-4:30pm",
       "venue": "KW Studios, 111 W Hastings St",
       "city": "Vancouver",
-      "description": "CHROMA II — Van Synth Meet live electronic/ambient afternoon at KW Studios, 111 W Hastings. Showpass live (story link Dec 24), GA $20.",
+      "description": "CHROMA II — Van Synth Meet live electronic/ambient afternoon at KW Studios, 111 W Hastings. Showpass live (story link Dec 24), GA $20. [run514 dedup] Roster (from run513 story+caption): Paul Finlay, scottmfr, johnbiehler, pysys_, six_five_zero_two, eldritch48, dougwgough. Showpass slug is roman-numeral vsm-presents-chroma-ii. This entry is canonical; run513 duplicate removed - its 'price/time TBC' open item was stale, this page already read GA $20, 1:30-4:30pm.",
       "priority": "standard",
       "price": "GA $20",
       "tags": [
@@ -7891,7 +7891,46 @@
       "post_url": "https://www.instagram.com/p/DhPIC0vJ1_1/",
       "source_account": "basementbar.vancouver",
       "found_at": "2026-12-27T08:42:32.789347+00:00"
+    },
+    {
+      "id": "guiltandco-nye-dawn-pemberton-2026-12-31",
+      "name": "NYE at Guilt & Co: Dawn Pemberton & NaRai Dawn",
+      "date": "2026-12-31",
+      "time": "8pm-2am",
+      "venue": "Guilt & Co, 1 Alexander St (Gastown)",
+      "city": "Vancouver",
+      "description": "Guilt & Co NYE: Dawn Pemberton (Vancouver soul/funk powerhouse) + NaRai Dawn, 8pm-2am. No tickets, walk-in; $12/person live-music fee added to bill (Thu rate per their card). Cheapest live-band NYE in the fork after Basement no-cover. From the Dec 27-Jan 2 week card (their story).",
+      "priority": "standard",
+      "price": "$12/person music fee, walk-in",
+      "tags": [
+        "nye",
+        "live-music",
+        "soul",
+        "gastown"
+      ],
+      "source_account": "guiltandco",
+      "found_at": "2026-12-27T20:44:32.786662+00:00"
+    },
+    {
+      "id": "capra-noir-ride-the-rave-platform9-2027-01-08",
+      "name": "CAPRA NOIR - Ride The Rave at Platform 9",
+      "date": "2027-01-08",
+      "time": "22:00-04:00",
+      "venue": "Platform 9, 390 Industrial Ave",
+      "city": "Vancouver",
+      "description": "[run514 Dec 27 16:45 PST] JUST ANNOUNCED via ride.therave story (RA link sticker). Three chapters: I 22:00-00:00 Behrad Tehrani b2b David Alcaniz / II 00:00-02:00 Fizch b2b Devonn / III 02:00-04:00 THE C birthday set. Funktion-One. Poster says LIMITED EARLY BIRDS live now - price unresolved (RA cloudflare-blocked at find, re-probe). Behrad all-night-long Dec 18 precedent: cheap early tiers sell through fast. Fri eve clear on calendar (tennis Sat 12:30). Stacks with Fingerprint Gallery opening 6-9pm same night + diy_rave Sat Jan 9 - big weekend.",
+      "priority": "watch",
+      "price": "TBC - limited early birds on RA at announce",
+      "tags": [
+        "warehouse",
+        "house",
+        "platform9",
+        "early-bird"
+      ],
+      "ticket_url": "https://ra.co/events/2616939",
+      "source_account": "ride.therave",
+      "found_at": "2026-12-28T00:42:03.008755+00:00"
     }
   ],
-  "last_updated": "2026-12-27T08:42:32.789935+00:00"
+  "last_updated": "2026-12-28T00:42:03.009048+00:00"
 }
