@@ -7930,7 +7930,29 @@
       "ticket_url": "https://ra.co/events/2616939",
       "source_account": "ride.therave",
       "found_at": "2026-12-28T00:42:03.008755+00:00"
+    },
+    {
+      "id": "lullaby-transition-2027-nye-2026-12-31",
+      "name": "TRANSITION 2027 (Lullaby NYE)",
+      "date": "2026-12-31",
+      "time": "10:00 PM - 8:00 AM",
+      "venue": "Secret location (TBD, revealed to ticket holders)",
+      "city": "Vancouver",
+      "description": "Lullaby (the forest-rave / SUMMER GONE crew, best taste fit on file) NYE: techno & house, 10pm til 8am, secret location. NOT sold out as of Dec 30 ~1pm: tiers CA$17.53-$44.26 incl fees. Lullaby events sell out — buy today if going. Caught via their Eventbrite org page while IG is logged out; their eventbrite tz is mis-set (Cambridge Bay) so trust the printed clock times, not the offset.",
+      "priority": "urgent",
+      "price": "CA$17.53-$44.26",
+      "tags": [
+        "nye",
+        "techno",
+        "house",
+        "secret-location",
+        "lullaby",
+        "underground"
+      ],
+      "ticket_url": "https://www.eventbrite.ca/e/transition-2027-tickets-2008119043115",
+      "source_account": "lullabyyvr",
+      "found_at": "2026-12-30T16:39:25.428174+00:00"
     }
   ],
-  "last_updated": "2026-12-28T00:42:03.009048+00:00"
+  "last_updated": "2026-12-30T16:39:25.428386+00:00"
 }
