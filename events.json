@@ -7952,7 +7952,47 @@
       "ticket_url": "https://www.eventbrite.ca/e/transition-2027-tickets-2008119043115",
       "source_account": "lullabyyvr",
       "found_at": "2026-12-30T16:39:25.428174+00:00"
+    },
+    {
+      "id": "conduit-synth-dimension-2027-01-30",
+      "name": "Conduit to the Synth Dimension — DRAEMUS, The Bifurcated, BlackStarOffline",
+      "date": "2027-01-30",
+      "time": "doors 8:30pm",
+      "venue": "Conduit Gallery, Vancouver (exact location on day of show)",
+      "city": "Vancouver",
+      "description": "Live synth showcase in a gallery room: DRAEMUS + The Bifurcated + BlackStarOffline. $20, all ages, small-cap. Stackable after his Spark Plug Project session at Apricity (1-5pm, held); note Sunday outdoors block 10am next morning.",
+      "priority": "standard",
+      "price": "$20",
+      "tags": [
+        "synth",
+        "live-electronic",
+        "gallery",
+        "small-cap"
+      ],
+      "ticket_url": "https://www.showpass.com/conduit-to-the-synth-dimension/",
+      "source_account": "showpass-org-sweep",
+      "found_at": "2026-12-31T04:39:23.432196+00:00"
+    },
+    {
+      "id": "slice-craft-coven-witchy-still-life-2027-01-05",
+      "name": "Craft Coven: Witchy Still Life Drawing w/ @lkartstudios",
+      "date": "2027-01-05",
+      "time": "evening (see listing)",
+      "venue": "Slice of Life, 1636 Venables St",
+      "city": "Vancouver",
+      "description": "Guided still-life drawing night, witchy edition, part of Slice Craft Coven series. $30, in stock as of Dec 31. Materials incl. Found via slicevancouver.ca (IG logged out).",
+      "priority": "standard",
+      "price": "$30",
+      "tags": [
+        "drawing",
+        "crafts",
+        "community",
+        "vancouver"
+      ],
+      "ticket_url": "https://www.slicevancouver.ca/",
+      "source_account": "slicevancouver",
+      "found_at": "2026-12-31T16:41:12.153717+00:00"
     }
   ],
-  "last_updated": "2026-12-30T16:39:25.428386+00:00"
+  "last_updated": "2026-12-31T16:41:12.153956+00:00"
 }
