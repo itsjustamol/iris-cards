@@ -7277,7 +7277,7 @@
       "time": "Doors 7:00 PM, show 7:30 PM",
       "venue": "Fox Cabaret, 2321 Main St",
       "city": "Vancouver",
-      "description": "Bristol minimal-jazz/leftfield trio (World of Echo / trip-hop adjacent) - a genuinely niche booking in a small room, way off the usual Fox mainstream register. $25 + fees (~$34 all-in), 19+. Timbre presents.",
+      "description": "Bristol minimal-jazz/leftfield trio (World of Echo / trip-hop adjacent) - a genuinely niche booking in a small room, way off the usual Fox mainstream register. $25 + fees (~$34 all-in), 19+. Timbre presents. STACKS: amol holds Romain Garcia at Celebrities 22:00 the same night - this show ends ~21:30, Main St to Davie St is ~15 min. Re-verified Dec 31: still in stock ($34.31 total).",
       "priority": "standard",
       "price": "$25 + fees",
       "tags": [
@@ -7992,7 +7992,107 @@
       "ticket_url": "https://www.slicevancouver.ca/",
       "source_account": "slicevancouver",
       "found_at": "2026-12-31T16:41:12.153717+00:00"
+    },
+    {
+      "id": "pitchblack-bowie-low-ziggy-lobe-2027-01-09",
+      "name": "Pitchblack Playback: David Bowie Low + Ziggy Stardust — listening in the dark",
+      "date": "2027-01-09",
+      "time": "sittings 10:00-19:30",
+      "venue": "Lobe Studio, 713 E Hastings St",
+      "city": "Vancouver",
+      "description": "Pitch-black immersive listening session on Lobe 4DSOUND rig, two Bowie albums. Multiple sittings through the day. On sale $16.75-$43.16. Note: tennis 12:30 that day, pick a morning or late-afternoon sitting; diy_rave open decks same evening (tracked).",
+      "priority": "watch",
+      "price": "$16.75-$43.16 CAD",
+      "tags": [
+        "listening-session",
+        "hi-fi",
+        "immersive"
+      ],
+      "post_url": "https://lobestudio.ca/new-events/pitchblack-playback-david-bowie-low-amp-ziggy-stardust",
+      "ticket_url": "https://www.eventbrite.ca/e/pitchblack-playback-david-bowie-low-ziggy-stardust-tickets-2005818955491",
+      "source_account": "lobestudio_ (org page, IG outage)",
+      "found_at": "2027-01-01T16:40:18.272032+00:00"
+    },
+    {
+      "id": "pitchblack-badu-alchemist-lobe-2027-01-23",
+      "name": "Pitchblack Playback: Erykah Badu & The Alchemist Before The World Blows",
+      "date": "2027-01-23",
+      "time": "sittings 10:00-19:00",
+      "venue": "Lobe Studio, 713 E Hastings St",
+      "city": "Vancouver",
+      "description": "Pitch-black listening of Badu first album in 11 years. On sale $16.75-$43.16. Same day: tennis 12:30, Tara Clerkin Trio at Fox 19:30 (tracked), HELD Romain Garcia at Celebrities 22:00 — a daytime sitting stacks fine, triple-stack day.",
+      "priority": "watch",
+      "price": "$16.75-$43.16 CAD",
+      "tags": [
+        "listening-session",
+        "hi-fi",
+        "immersive"
+      ],
+      "post_url": "https://lobestudio.ca/new-events/pitchblack-playback-erykah-badu-amp-the-alchemist-before-the-world-blows",
+      "ticket_url": "https://www.eventbrite.ca/e/pitchblack-playback-erykah-badu-the-alchemist-before-the-world-blows-tickets-2005923453046",
+      "source_account": "lobestudio_ (org page, IG outage)",
+      "found_at": "2027-01-01T16:40:18.272254+00:00"
+    },
+    {
+      "id": "mix-lab-masterclass-lobe-2027-01-06",
+      "name": "MIX LAB: Mixing Masterclass Series w/ Chagy (Tearhands) — 3 Wednesdays",
+      "date": "2027-01-06",
+      "time": "16:00-18:00 (also Jan 13 + Jan 20)",
+      "venue": "Lobe Studio, 713 E Hastings St",
+      "city": "Vancouver",
+      "description": "Mixing/auditory-storytelling masterclass series, Wed Jan 6 + 13 + 20, one Eventbrite listing $32.59-$64.30 (per-session vs series). DJ-workshop column. Jan 13 session ends 18:00 before his 19:00 Rio hold — stackable; Jan 6 + 20 clear.",
+      "priority": "standard",
+      "price": "$32.59-$64.30 CAD",
+      "tags": [
+        "dj-workshop",
+        "production",
+        "workshop"
+      ],
+      "post_url": "https://lobestudio.ca/new-events/mix-lab-mixing-masterclass-series",
+      "ticket_url": "https://www.eventbrite.ca/e/mix-lab-mixing-masterclass-series-tickets-2006358918535",
+      "source_account": "lobestudio_ (org page, IG outage)",
+      "found_at": "2027-01-01T16:40:18.272258+00:00"
+    },
+    {
+      "id": "book-club-space-out-lobe-2027-01-17",
+      "name": "Book Club x SPACE OUT — reading + tea + ambient music at Lobe",
+      "date": "2027-01-17",
+      "time": "09:00-13:00",
+      "venue": "Lobe Studio, 713 E Hastings St",
+      "city": "Vancouver",
+      "description": "Bring a book, sip tea, ambient music on the Lobe system. Casual community morning, on sale, no price listed (likely low/free). Brushes his 10:00 Sunday-outdoors block; CHROMA II at KW Studios 13:30 same day (tracked) — doable back to back.",
+      "priority": "standard",
+      "price": "TBD (no price listed)",
+      "tags": [
+        "community",
+        "ambient",
+        "casual"
+      ],
+      "post_url": "https://lobestudio.ca/new-events/bookclubxspaceout",
+      "ticket_url": "https://www.eventbrite.com/e/the-book-club-x-space-out-tickets-2008252072008",
+      "source_account": "lobestudio_ (org page, IG outage)",
+      "found_at": "2027-01-01T16:40:18.272261+00:00"
+    },
+    {
+      "id": "blood-virtue-brandon-wint-lobe-2027-01-28",
+      "name": "Blood & Virtue — Brandon Wint poetry + music listening",
+      "date": "2027-01-28",
+      "time": "16:00-18:00",
+      "venue": "Lobe Studio, 713 E Hastings St",
+      "city": "Vancouver",
+      "description": "Listening of a poetry + musical work by Brandon Wint and collaborators on the Lobe rig. $22.02, on sale. Honest label: spoken-word register, not electronic. Ends 18:00 as his Bleach open decks hold (611 Gore, 5 min away) starts — tight stack.",
+      "priority": "standard",
+      "price": "$22.02 CAD",
+      "tags": [
+        "listening-session",
+        "spoken-word",
+        "art"
+      ],
+      "post_url": "https://lobestudio.ca/new-events/bloodandvirtue",
+      "ticket_url": "https://www.eventbrite.ca/e/blood-virtue-brandon-wint-tickets-2008250583556",
+      "source_account": "lobestudio_ (org page, IG outage)",
+      "found_at": "2027-01-01T16:40:18.272263+00:00"
     }
   ],
-  "last_updated": "2026-12-31T16:41:12.153956+00:00"
+  "last_updated": "2027-01-01T16:40:18.272266+00:00"
 }
