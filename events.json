@@ -8092,7 +8092,49 @@
       "ticket_url": "https://www.eventbrite.ca/e/blood-virtue-brandon-wint-tickets-2008250583556",
       "source_account": "lobestudio_ (org page, IG outage)",
       "found_at": "2027-01-01T16:40:18.272263+00:00"
+    },
+    {
+      "id": "lighta-post-nye-secret-location-2027-01-02",
+      "name": "LIGHTA! POST NYE - full crew bass/dub throwdown, secret location",
+      "date": "2027-01-02",
+      "time": "21:00-03:00",
+      "venue": "Secret location (emailed to ticket holders)",
+      "city": "Vancouver",
+      "description": "TONIGHT. The annual post-NYE Lighta! Sound full crew session: Michael Red, The Librarian, Max Ulis, Taal Mala, Daega Sound, Tank Gyal + more. Dubstep/jungle/heady bass, RA Pick, 401 interested. SLAB is the promoter (the vinyl-only Platform 9 crew). FINAL release tier $39.75 is the only one left and online sales close 3am - buy before heading out. 19+. Note: he has record winter solace 26 at 7pm; doors 9pm so it can stack after.",
+      "priority": "urgent",
+      "price": "$39.75 final release (incl RA fee)",
+      "tags": [
+        "bass",
+        "dubstep",
+        "jungle",
+        "secret-location",
+        "underground"
+      ],
+      "ticket_url": "https://ra.co/events/2561875",
+      "source_account": "ra.co/promoters (SLAB orbit)",
+      "found_at": "2027-01-02T16:42:31.761782+00:00"
+    },
+    {
+      "id": "liminal-space-ep34-bside-radio-2027-01-02",
+      "name": "Liminal Space Ep.34 - free techno/electro radio session",
+      "date": "2027-01-02",
+      "time": "16:00-18:00",
+      "venue": "Bside Radio @ Beaumont Studios, 326 W 5th Ave",
+      "city": "Vancouver",
+      "description": "TODAY 4-6pm. Adam 2 + bronson play techno/electro at the Beaumont Studios community radio station. Free, BYOB, donation to Beaumont encouraged. Casual drop-in, monthly series (Ep.34). Fits the free-community-gathering column; his afternoon is clear (career deep work is morning, recording at 7pm).",
+      "priority": "standard",
+      "price": "free (BYOB, donation encouraged)",
+      "tags": [
+        "techno",
+        "electro",
+        "free",
+        "community",
+        "radio"
+      ],
+      "ticket_url": "https://ra.co/events/2619071",
+      "source_account": "bside radio via RA",
+      "found_at": "2027-01-02T16:42:31.762007+00:00"
     }
   ],
-  "last_updated": "2027-01-01T16:40:18.272266+00:00"
+  "last_updated": "2027-01-02T16:42:31.762010+00:00"
 }
